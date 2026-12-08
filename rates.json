@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:36:18.016Z",
+  "generated_at": "2026-12-08T07:08:30.842Z",
   "source": "Hotelogix Web Booking Engine (booking.staygrid.com)",
   "branches": {
     "shafa": {
@@ -10,70 +10,6 @@
       "currency": "SAR",
       "tax": "شامل الضريبة",
       "windows": [
-        {
-          "checkin": "2026-12-08",
-          "checkout": "2026-12-09",
-          "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "SUT",
-            "room": "جناح من غرفة نوم وصالة",
-            "name_page": "Suite",
-            "total": 269,
-            "per_night": 269,
-            "rooms_left": 3
-          },
-          "rooms": [
-            {
-              "code": "SUT",
-              "room": "جناح من غرفة نوم وصالة",
-              "name_page": "Suite",
-              "total": 269,
-              "per_night": 269,
-              "rooms_left": 3
-            },
-            {
-              "code": "SUTWT",
-              "room": "جناح من غرفة نوم وصالة مع تراس",
-              "name_page": "Suite with Terrace",
-              "total": 329,
-              "per_night": 329,
-              "rooms_left": 1
-            },
-            {
-              "code": "JVILA",
-              "room": "فيلا دورين مع بلكونة وإطلالة",
-              "name_page": "Junior Villa with View and Balcony",
-              "total": 379,
-              "per_night": 379,
-              "rooms_left": null
-            },
-            {
-              "code": "TBS",
-              "room": "جناح من غرفتين نوم وصالة",
-              "name_page": "Two Bedrooms Suite",
-              "total": 399,
-              "per_night": 399,
-              "rooms_left": 4
-            },
-            {
-              "code": "TBSVB",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Two Bedrooms Suite with View and Balcony",
-              "total": 489,
-              "per_night": 489,
-              "rooms_left": null
-            },
-            {
-              "code": "HANDI",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
-              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
-              "total": 489,
-              "per_night": 489,
-              "rooms_left": 1
-            }
-          ]
-        },
         {
           "checkin": "2026-12-09",
           "checkout": "2026-12-10",
@@ -95,14 +31,6 @@
               "total": 269,
               "per_night": 269,
               "rooms_left": 3
-            },
-            {
-              "code": "SUTWT",
-              "room": "جناح من غرفة نوم وصالة مع تراس",
-              "name_page": "Suite with Terrace",
-              "total": 329,
-              "per_night": 329,
-              "rooms_left": 1
             },
             {
               "code": "JVILA",
@@ -161,14 +89,6 @@
               "rooms_left": null
             },
             {
-              "code": "SUTWVB",
-              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Suite with View and Balcony",
-              "total": 399,
-              "per_night": 399,
-              "rooms_left": 2
-            },
-            {
               "code": "JVILA",
               "room": "فيلا دورين مع بلكونة وإطلالة",
               "name_page": "Junior Villa with View and Balcony",
@@ -190,7 +110,7 @@
               "name_page": "Two Bedrooms Suite with View and Balcony",
               "total": 599,
               "per_night": 599,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "HANDI",
@@ -225,22 +145,6 @@
               "rooms_left": null
             },
             {
-              "code": "SUTWVB",
-              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Suite with View and Balcony",
-              "total": 399,
-              "per_night": 399,
-              "rooms_left": 2
-            },
-            {
-              "code": "SUTWT",
-              "room": "جناح من غرفة نوم وصالة مع تراس",
-              "name_page": "Suite with Terrace",
-              "total": 419,
-              "per_night": 419,
-              "rooms_left": 1
-            },
-            {
               "code": "JVILA",
               "room": "فيلا دورين مع بلكونة وإطلالة",
               "name_page": "Junior Villa with View and Balcony",
@@ -254,7 +158,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 509,
               "per_night": 509,
-              "rooms_left": null
+              "rooms_left": 3
             },
             {
               "code": "TBSVB",
@@ -262,7 +166,7 @@
               "name_page": "Two Bedrooms Suite with View and Balcony",
               "total": 599,
               "per_night": 599,
-              "rooms_left": null
+              "rooms_left": 3
             },
             {
               "code": "HANDI",
@@ -374,7 +278,7 @@
               "name_page": "Suite with View and Balcony",
               "total": 309,
               "per_night": 309,
-              "rooms_left": 2
+              "rooms_left": 1
             },
             {
               "code": "SUTWT",
@@ -446,7 +350,7 @@
               "name_page": "Suite with View and Balcony",
               "total": 309,
               "per_night": 309,
-              "rooms_left": 3
+              "rooms_left": 1
             },
             {
               "code": "SUTWT",
@@ -470,7 +374,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -494,13 +398,65 @@
           "checkin": "2026-12-15",
           "checkout": "2026-12-16",
           "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/e26dfabfca8b01ef86626f098f43a32317966111736b161c65830a5____WUFYN",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia Map Data 200 m Terms 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers C"
-          }
+          "status": "ok",
+          "cheapest": {
+            "code": "SUT",
+            "room": "جناح من غرفة نوم وصالة",
+            "name_page": "Suite",
+            "total": 269,
+            "per_night": 269,
+            "rooms_left": null
+          },
+          "rooms": [
+            {
+              "code": "SUT",
+              "room": "جناح من غرفة نوم وصالة",
+              "name_page": "Suite",
+              "total": 269,
+              "per_night": 269,
+              "rooms_left": null
+            },
+            {
+              "code": "SUTWVB",
+              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Suite with View and Balcony",
+              "total": 309,
+              "per_night": 309,
+              "rooms_left": 3
+            },
+            {
+              "code": "JVILA",
+              "room": "فيلا دورين مع بلكونة وإطلالة",
+              "name_page": "Junior Villa with View and Balcony",
+              "total": 379,
+              "per_night": 379,
+              "rooms_left": null
+            },
+            {
+              "code": "TBS",
+              "room": "جناح من غرفتين نوم وصالة",
+              "name_page": "Two Bedrooms Suite",
+              "total": 399,
+              "per_night": 399,
+              "rooms_left": 4
+            },
+            {
+              "code": "TBSVB",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Two Bedrooms Suite with View and Balcony",
+              "total": 489,
+              "per_night": 489,
+              "rooms_left": null
+            },
+            {
+              "code": "HANDI",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
+              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
+              "total": 489,
+              "per_night": 489,
+              "rooms_left": 1
+            }
+          ]
         },
         {
           "checkin": "2026-12-16",
@@ -546,7 +502,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -682,7 +638,7 @@
               "name_page": "Two Bedrooms Suite with View and Balcony",
               "total": 599,
               "per_night": 599,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "HANDI",
@@ -810,7 +766,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "TBSVB",
@@ -954,7 +910,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "TBSVB",
@@ -1026,7 +982,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "TBSVB",
@@ -1098,7 +1054,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 509,
               "per_night": 509,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -1314,7 +1270,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -1458,7 +1414,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "TBSVB",
@@ -1602,7 +1558,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 509,
               "per_night": 509,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "TBSVB",
@@ -1633,7 +1589,7 @@
             "name_page": "Suite",
             "total": 359,
             "per_night": 359,
-            "rooms_left": null
+            "rooms_left": 4
           },
           "rooms": [
             {
@@ -1642,7 +1598,7 @@
               "name_page": "Suite",
               "total": 359,
               "per_night": 359,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "SUTWVB",
@@ -1674,7 +1630,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 509,
               "per_night": 509,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -1746,7 +1702,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "TBSVB",
@@ -1818,7 +1774,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "TBSVB",
@@ -2114,7 +2070,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 759,
               "per_night": 759,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -2450,7 +2406,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 759,
               "per_night": 759,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -2514,7 +2470,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 759,
               "per_night": 759,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -2586,7 +2542,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 759,
               "per_night": 759,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "TBSVB",
@@ -2722,7 +2678,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -2794,7 +2750,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "TBSVB",
@@ -2938,7 +2894,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -3154,7 +3110,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 509,
               "per_night": 509,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -3226,7 +3182,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "TBSVB",
@@ -3298,7 +3254,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -3442,7 +3398,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -3586,7 +3542,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 509,
               "per_night": 509,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -3658,7 +3614,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 509,
               "per_night": 509,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -3730,7 +3686,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -3802,7 +3758,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -3874,7 +3830,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -3946,7 +3902,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "TBSVB",
@@ -4018,7 +3974,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -4162,7 +4118,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 509,
               "per_night": 509,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "TBSVB",
@@ -4181,6 +4137,78 @@
               "rooms_left": 1
             }
           ]
+        },
+        {
+          "checkin": "2027-02-06",
+          "checkout": "2027-02-07",
+          "nights": 1,
+          "status": "ok",
+          "cheapest": {
+            "code": "SUT",
+            "room": "جناح من غرفة نوم وصالة",
+            "name_page": "Suite",
+            "total": 269,
+            "per_night": 269,
+            "rooms_left": null
+          },
+          "rooms": [
+            {
+              "code": "SUT",
+              "room": "جناح من غرفة نوم وصالة",
+              "name_page": "Suite",
+              "total": 269,
+              "per_night": 269,
+              "rooms_left": null
+            },
+            {
+              "code": "SUTWVB",
+              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Suite with View and Balcony",
+              "total": 309,
+              "per_night": 309,
+              "rooms_left": 3
+            },
+            {
+              "code": "SUTWT",
+              "room": "جناح من غرفة نوم وصالة مع تراس",
+              "name_page": "Suite with Terrace",
+              "total": 329,
+              "per_night": 329,
+              "rooms_left": 1
+            },
+            {
+              "code": "JVILA",
+              "room": "فيلا دورين مع بلكونة وإطلالة",
+              "name_page": "Junior Villa with View and Balcony",
+              "total": 379,
+              "per_night": 379,
+              "rooms_left": null
+            },
+            {
+              "code": "TBS",
+              "room": "جناح من غرفتين نوم وصالة",
+              "name_page": "Two Bedrooms Suite",
+              "total": 399,
+              "per_night": 399,
+              "rooms_left": 4
+            },
+            {
+              "code": "TBSVB",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Two Bedrooms Suite with View and Balcony",
+              "total": 489,
+              "per_night": 489,
+              "rooms_left": null
+            },
+            {
+              "code": "HANDI",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
+              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
+              "total": 489,
+              "per_night": 489,
+              "rooms_left": 1
+            }
+          ]
         }
       ]
     },
@@ -4193,78 +4221,6 @@
       "tax": "شامل الضريبة",
       "windows": [
         {
-          "checkin": "2026-12-08",
-          "checkout": "2026-12-09",
-          "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 266.87,
-            "per_night": 266.87,
-            "rooms_left": 1
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 266.87,
-              "per_night": 266.87,
-              "rooms_left": 1
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 320.4,
-              "per_night": 320.4,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 343.34,
-              "per_night": 343.34,
-              "rooms_left": 4
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 519.22,
-              "per_night": 519.22,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 549.8,
-              "per_night": 549.8,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 588.04,
-              "per_night": 588.04,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 626.27,
-              "per_night": 626.27,
-              "rooms_left": 1
-            }
-          ]
-        },
-        {
           "checkin": "2026-12-09",
           "checkout": "2026-12-10",
           "nights": 1,
@@ -4273,65 +4229,49 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 274.5,
-            "per_night": 274.5,
-            "rooms_left": 2
+            "total": 236.18,
+            "per_night": 236.18,
+            "rooms_left": 1
           },
           "rooms": [
             {
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 274.5,
-              "per_night": 274.5,
-              "rooms_left": 2
+              "total": 236.18,
+              "per_night": 236.18,
+              "rooms_left": 1
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 329.55,
-              "per_night": 329.55,
+              "total": 283.56,
+              "per_night": 283.56,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 353.15,
-              "per_night": 353.15,
-              "rooms_left": 3
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 534.05,
-              "per_night": 534.05,
-              "rooms_left": 1
+              "total": 303.85,
+              "per_night": 303.85,
+              "rooms_left": null
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 565.51,
-              "per_night": 565.51,
+              "total": 486.58,
+              "per_night": 486.58,
               "rooms_left": 2
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 565.51,
-              "per_night": 565.51,
-              "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 644.16,
-              "per_night": 644.16,
+              "total": 554.25,
+              "per_night": 554.25,
               "rooms_left": 1
             }
           ]
@@ -4345,8 +4285,8 @@
             "code": "OBA",
             "room": "جناح",
             "name_page": "Suite",
-            "total": 475.4,
-            "per_night": 475.4,
+            "total": 362.15,
+            "per_night": 362.15,
             "rooms_left": null
           },
           "rooms": [
@@ -4354,24 +4294,24 @@
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 475.4,
-              "per_night": 475.4,
+              "total": 362.15,
+              "per_night": 362.15,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 503.42,
-              "per_night": 503.42,
+              "total": 383.5,
+              "per_night": 383.5,
               "rooms_left": null
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 792.95,
-              "per_night": 792.95,
+              "total": 604.06,
+              "per_night": 604.06,
               "rooms_left": 1
             }
           ]
@@ -4382,60 +4322,44 @@
           "nights": 1,
           "status": "ok",
           "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 357.43,
-            "per_night": 357.43,
-            "rooms_left": 1
+            "code": "OBA",
+            "room": "جناح",
+            "name_page": "Suite",
+            "total": 398.03,
+            "per_night": 398.03,
+            "rooms_left": null
           },
           "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 357.43,
-              "per_night": 357.43,
-              "rooms_left": 1
-            },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 444.82,
-              "per_night": 444.82,
+              "total": 398.03,
+              "per_night": 398.03,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 471.04,
-              "per_night": 471.04,
+              "total": 421.49,
+              "per_night": 421.49,
               "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 663.3,
-              "per_night": 663.3,
-              "rooms_left": 2
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 707,
-              "per_night": 707,
+              "total": 632.62,
+              "per_night": 632.62,
               "rooms_left": 1
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 741.95,
-              "per_night": 741.95,
+              "total": 663.9,
+              "per_night": 663.9,
               "rooms_left": 1
             }
           ]
@@ -4449,8 +4373,8 @@
             "code": "OBA",
             "room": "جناح",
             "name_page": "Suite",
-            "total": 330.5,
-            "per_night": 330.5,
+            "total": 294.92,
+            "per_night": 294.92,
             "rooms_left": null
           },
           "rooms": [
@@ -4458,48 +4382,48 @@
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 330.5,
-              "per_night": 330.5,
+              "total": 294.92,
+              "per_night": 294.92,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 355.34,
-              "per_night": 355.34,
+              "total": 317.1,
+              "per_night": 317.1,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 545.86,
-              "per_night": 545.86,
-              "rooms_left": 2
+              "total": 487.1,
+              "per_night": 487.1,
+              "rooms_left": 1
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 578.99,
-              "per_night": 578.99,
+              "total": 516.67,
+              "per_night": 516.67,
               "rooms_left": 1
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 620.4,
-              "per_night": 620.4,
+              "total": 553.62,
+              "per_night": 553.62,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 661.82,
-              "per_night": 661.82,
+              "total": 590.58,
+              "per_night": 590.58,
               "rooms_left": 1
             }
           ]
@@ -4510,68 +4434,60 @@
           "nights": 1,
           "status": "ok",
           "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 258.17,
-            "per_night": 258.17,
-            "rooms_left": 1
+            "code": "OBA",
+            "room": "جناح",
+            "name_page": "Suite",
+            "total": 278.18,
+            "per_night": 278.18,
+            "rooms_left": null
           },
           "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 258.17,
-              "per_night": 258.17,
-              "rooms_left": 1
-            },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 311.48,
-              "per_night": 311.48,
+              "total": 278.18,
+              "per_night": 278.18,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 334.33,
-              "per_night": 334.33,
+              "total": 298.59,
+              "per_night": 298.59,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 509.49,
-              "per_night": 509.49,
+              "total": 455.02,
+              "per_night": 455.02,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 539.95,
-              "per_night": 539.95,
+              "total": 482.23,
+              "per_night": 482.23,
               "rooms_left": 1
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 578.03,
-              "per_night": 578.03,
+              "total": 516.23,
+              "per_night": 516.23,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 616.11,
-              "per_night": 616.11,
+              "total": 550.24,
+              "per_night": 550.24,
               "rooms_left": 1
             }
           ]
@@ -4580,13 +4496,65 @@
           "checkin": "2026-12-14",
           "checkout": "2026-12-15",
           "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/e26dfabfca8b01ef86626f098f43a32317966130026b16238a096f1____VEwvO",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia Map Data 200 m Terms +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Condition"
-          }
+          "status": "ok",
+          "cheapest": {
+            "code": "OBA",
+            "room": "جناح",
+            "name_page": "Suite",
+            "total": 272.34,
+            "per_night": 272.34,
+            "rooms_left": null
+          },
+          "rooms": [
+            {
+              "code": "OBA",
+              "room": "جناح",
+              "name_page": "Suite",
+              "total": 272.34,
+              "per_night": 272.34,
+              "rooms_left": null
+            },
+            {
+              "code": "OBACV",
+              "room": "جناح غرفة نوم مع إطلالة على المدينة",
+              "name_page": "One Bedroom Suite with City View",
+              "total": 292.32,
+              "per_night": 292.32,
+              "rooms_left": null
+            },
+            {
+              "code": "TBA",
+              "room": "جناح غرفتين",
+              "name_page": "Two Bedrooms Suite",
+              "total": 445.47,
+              "per_night": 445.47,
+              "rooms_left": 3
+            },
+            {
+              "code": "TBACV",
+              "room": "جناح غرفتين مع إطلالة على المدينة",
+              "name_page": "Two Bedrooms Suite with City View",
+              "total": 472.1,
+              "per_night": 472.1,
+              "rooms_left": 2
+            },
+            {
+              "code": "TBSS",
+              "room": "جناح غرفتين سوبيريور",
+              "name_page": "Two bedrooms superior suite",
+              "total": 512.06,
+              "per_night": 512.06,
+              "rooms_left": 1
+            },
+            {
+              "code": "TBSSC",
+              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
+              "name_page": "Two bedrooms superior suite With City View",
+              "total": 538.69,
+              "per_night": 538.69,
+              "rooms_left": 1
+            }
+          ]
         },
         {
           "checkin": "2026-12-15",
@@ -4597,8 +4565,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 243.35,
-            "per_night": 243.35,
+            "total": 217.44,
+            "per_night": 217.44,
             "rooms_left": 3
           },
           "rooms": [
@@ -4606,56 +4574,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 243.35,
-              "per_night": 243.35,
+              "total": 217.44,
+              "per_night": 217.44,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 292.16,
-              "per_night": 292.16,
+              "total": 261.06,
+              "per_night": 261.06,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 313.08,
-              "per_night": 313.08,
+              "total": 279.74,
+              "per_night": 279.74,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 473.45,
-              "per_night": 473.45,
+              "total": 423.05,
+              "per_night": 423.05,
               "rooms_left": 2
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 501.35,
-              "per_night": 501.35,
+              "total": 447.97,
+              "per_night": 447.97,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 536.21,
-              "per_night": 536.21,
+              "total": 479.13,
+              "per_night": 479.13,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 571.07,
-              "per_night": 571.07,
+              "total": 510.28,
+              "per_night": 510.28,
               "rooms_left": 1
             }
           ]
@@ -4669,8 +4637,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 238.39,
-            "per_night": 238.39,
+            "total": 213.09,
+            "per_night": 213.09,
             "rooms_left": 3
           },
           "rooms": [
@@ -4678,56 +4646,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 238.39,
-              "per_night": 238.39,
+              "total": 213.09,
+              "per_night": 213.09,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 286.2,
-              "per_night": 286.2,
+              "total": 255.84,
+              "per_night": 255.84,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 306.69,
-              "per_night": 306.69,
+              "total": 274.15,
+              "per_night": 274.15,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 463.79,
-              "per_night": 463.79,
+              "total": 414.59,
+              "per_night": 414.59,
               "rooms_left": 2
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 491.11,
-              "per_night": 491.11,
+              "total": 439.01,
+              "per_night": 439.01,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 491.11,
-              "per_night": 491.11,
+              "total": 439.01,
+              "per_night": 439.01,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 559.42,
-              "per_night": 559.42,
+              "total": 500.07,
+              "per_night": 500.07,
               "rooms_left": 1
             }
           ]
@@ -4741,8 +4709,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 291.01,
-            "per_night": 291.01,
+            "total": 239.03,
+            "per_night": 239.03,
             "rooms_left": 3
           },
           "rooms": [
@@ -4750,56 +4718,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 291.01,
-              "per_night": 291.01,
+              "total": 239.03,
+              "per_night": 239.03,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 362.16,
-              "per_night": 362.16,
+              "total": 297.47,
+              "per_night": 297.47,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 383.51,
-              "per_night": 383.51,
+              "total": 315,
+              "per_night": 315,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 540.04,
-              "per_night": 540.04,
+              "total": 443.57,
+              "per_night": 443.57,
               "rooms_left": 2
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 575.61,
-              "per_night": 575.61,
+              "total": 472.8,
+              "per_night": 472.8,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 604.07,
-              "per_night": 604.07,
+              "total": 496.17,
+              "per_night": 496.17,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 639.65,
-              "per_night": 639.65,
+              "total": 525.39,
+              "per_night": 525.39,
               "rooms_left": 1
             }
           ]
@@ -4813,8 +4781,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 276.46,
-            "per_night": 276.46,
+            "total": 248.99,
+            "per_night": 248.99,
             "rooms_left": 3
           },
           "rooms": [
@@ -4822,56 +4790,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 276.46,
-              "per_night": 276.46,
+              "total": 248.99,
+              "per_night": 248.99,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 344.05,
-              "per_night": 344.05,
+              "total": 309.86,
+              "per_night": 309.86,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 364.33,
-              "per_night": 364.33,
+              "total": 328.13,
+              "per_night": 328.13,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 513.04,
-              "per_night": 513.04,
+              "total": 462.06,
+              "per_night": 462.06,
               "rooms_left": 2
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 546.83,
-              "per_night": 546.83,
+              "total": 492.49,
+              "per_night": 492.49,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 573.87,
-              "per_night": 573.87,
+              "total": 516.84,
+              "per_night": 516.84,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 607.67,
-              "per_night": 607.67,
+              "total": 547.28,
+              "per_night": 547.28,
               "rooms_left": 1
             }
           ]
@@ -4885,8 +4853,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 237.09,
-            "per_night": 237.09,
+            "total": 203.66,
+            "per_night": 203.66,
             "rooms_left": 3
           },
           "rooms": [
@@ -4894,56 +4862,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 237.09,
-              "per_night": 237.09,
+              "total": 203.66,
+              "per_night": 203.66,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 287.53,
-              "per_night": 287.53,
+              "total": 246.99,
+              "per_night": 246.99,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 309.15,
-              "per_night": 309.15,
+              "total": 265.56,
+              "per_night": 265.56,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 474.9,
-              "per_night": 474.9,
+              "total": 407.93,
+              "per_night": 407.93,
               "rooms_left": 1
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 503.72,
-              "per_night": 503.72,
+              "total": 432.69,
+              "per_night": 432.69,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 539.75,
-              "per_night": 539.75,
+              "total": 463.64,
+              "per_night": 463.64,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 575.79,
-              "per_night": 575.79,
+              "total": 494.59,
+              "per_night": 494.59,
               "rooms_left": 1
             }
           ]
@@ -4957,8 +4925,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 264.65,
-            "per_night": 264.65,
+            "total": 227.34,
+            "per_night": 227.34,
             "rooms_left": 2
           },
           "rooms": [
@@ -4966,48 +4934,48 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 264.65,
-              "per_night": 264.65,
+              "total": 227.34,
+              "per_night": 227.34,
               "rooms_left": 2
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 319.3,
-              "per_night": 319.3,
+              "total": 274.28,
+              "per_night": 274.28,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 342.72,
-              "per_night": 342.72,
+              "total": 294.4,
+              "per_night": 294.4,
               "rooms_left": null
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 553.5,
-              "per_night": 553.5,
+              "total": 475.46,
+              "per_night": 475.46,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 592.54,
-              "per_night": 592.54,
+              "total": 508.99,
+              "per_night": 508.99,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 631.57,
-              "per_night": 631.57,
+              "total": 542.52,
+              "per_night": 542.52,
               "rooms_left": 1
             }
           ]
@@ -5021,8 +4989,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 252.98,
-            "per_night": 252.98,
+            "total": 217.31,
+            "per_night": 217.31,
             "rooms_left": 3
           },
           "rooms": [
@@ -5030,48 +4998,48 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 252.98,
-              "per_night": 252.98,
+              "total": 217.31,
+              "per_night": 217.31,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 305.22,
-              "per_night": 305.22,
+              "total": 262.19,
+              "per_night": 262.19,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 327.6,
-              "per_night": 327.6,
+              "total": 281.42,
+              "per_night": 281.42,
               "rooms_left": null
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 529.09,
-              "per_night": 529.09,
+              "total": 454.5,
+              "per_night": 454.5,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 573.87,
-              "per_night": 573.87,
+              "total": 492.96,
+              "per_night": 492.96,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 603.72,
-              "per_night": 603.72,
+              "total": 518.6,
+              "per_night": 518.6,
               "rooms_left": 1
             }
           ]
@@ -5080,145 +5048,25 @@
           "checkin": "2026-12-22",
           "checkout": "2026-12-23",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 248.51,
-            "per_night": 248.51,
-            "rooms_left": 2
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 248.51,
-              "per_night": 248.51,
-              "rooms_left": 2
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 298.36,
-              "per_night": 298.36,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 319.72,
-              "per_night": 319.72,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 483.49,
-              "per_night": 483.49,
-              "rooms_left": 3
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 511.98,
-              "per_night": 511.98,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 547.58,
-              "per_night": 547.58,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 583.18,
-              "per_night": 583.18,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/e26dfabfca8b01ef86626f098f43a32317967161956b17b6a325e15____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia Map Data 200 m Terms +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Condition"
+          }
         },
         {
           "checkin": "2026-12-23",
           "checkout": "2026-12-24",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 252.94,
-            "per_night": 252.94,
-            "rooms_left": 2
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 252.94,
-              "per_night": 252.94,
-              "rooms_left": 2
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 303.67,
-              "per_night": 303.67,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 325.41,
-              "per_night": 325.41,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 492.1,
-              "per_night": 492.1,
-              "rooms_left": 3
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 521.09,
-              "per_night": 521.09,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 521.09,
-              "per_night": 521.09,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 593.57,
-              "per_night": 593.57,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/e26dfabfca8b01ef86626f098f43a32317967162586b17b6e21aaa5____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia Map Data 200 m Terms +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Condition"
+          }
         },
         {
           "checkin": "2026-12-24",
@@ -5229,8 +5077,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 288.9,
-            "per_night": 288.9,
+            "total": 248.18,
+            "per_night": 248.18,
             "rooms_left": 2
           },
           "rooms": [
@@ -5238,56 +5086,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 288.9,
-              "per_night": 288.9,
+              "total": 248.18,
+              "per_night": 248.18,
               "rooms_left": 2
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 359.53,
-              "per_night": 359.53,
+              "total": 308.86,
+              "per_night": 308.86,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 380.73,
-              "per_night": 380.73,
+              "total": 327.07,
+              "per_night": 327.07,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 536.12,
-              "per_night": 536.12,
+              "total": 460.56,
+              "per_night": 460.56,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 571.44,
-              "per_night": 571.44,
+              "total": 490.9,
+              "per_night": 490.9,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 599.7,
-              "per_night": 599.7,
+              "total": 515.17,
+              "per_night": 515.17,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 635.01,
-              "per_night": 635.01,
+              "total": 545.51,
+              "per_night": 545.51,
               "rooms_left": 1
             }
           ]
@@ -5301,8 +5149,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 294.03,
-            "per_night": 294.03,
+            "total": 252.6,
+            "per_night": 252.6,
             "rooms_left": 2
           },
           "rooms": [
@@ -5310,56 +5158,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 294.03,
-              "per_night": 294.03,
+              "total": 252.6,
+              "per_night": 252.6,
               "rooms_left": 2
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 365.93,
-              "per_night": 365.93,
+              "total": 314.36,
+              "per_night": 314.36,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 387.49,
-              "per_night": 387.49,
+              "total": 332.89,
+              "per_night": 332.89,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 545.65,
-              "per_night": 545.65,
+              "total": 468.76,
+              "per_night": 468.76,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 581.6,
-              "per_night": 581.6,
+              "total": 499.64,
+              "per_night": 499.64,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 610.36,
-              "per_night": 610.36,
+              "total": 524.34,
+              "per_night": 524.34,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 646.3,
-              "per_night": 646.3,
+              "total": 555.22,
+              "per_night": 555.22,
               "rooms_left": 1
             }
           ]
@@ -5373,8 +5221,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 240.61,
-            "per_night": 240.61,
+            "total": 206.71,
+            "per_night": 206.71,
             "rooms_left": 2
           },
           "rooms": [
@@ -5382,56 +5230,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 240.61,
-              "per_night": 240.61,
+              "total": 206.71,
+              "per_night": 206.71,
               "rooms_left": 2
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 291.81,
-              "per_night": 291.81,
+              "total": 250.68,
+              "per_night": 250.68,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 313.75,
-              "per_night": 313.75,
+              "total": 269.53,
+              "per_night": 269.53,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 481.96,
-              "per_night": 481.96,
+              "total": 414.04,
+              "per_night": 414.04,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 511.21,
-              "per_night": 511.21,
+              "total": 439.17,
+              "per_night": 439.17,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 547.78,
-              "per_night": 547.78,
+              "total": 470.58,
+              "per_night": 470.58,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 584.34,
-              "per_night": 584.34,
+              "total": 502,
+              "per_night": 502,
               "rooms_left": 1
             }
           ]
@@ -5445,8 +5293,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 275.14,
-            "per_night": 275.14,
+            "total": 216.58,
+            "per_night": 216.58,
             "rooms_left": 1
           },
           "rooms": [
@@ -5454,56 +5302,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 275.14,
-              "per_night": 275.14,
+              "total": 216.58,
+              "per_night": 216.58,
               "rooms_left": 1
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 331.95,
-              "per_night": 331.95,
+              "total": 261.3,
+              "per_night": 261.3,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 356.3,
-              "per_night": 356.3,
+              "total": 280.47,
+              "per_night": 280.47,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 542.98,
-              "per_night": 542.98,
+              "total": 427.41,
+              "per_night": 427.41,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 575.44,
-              "per_night": 575.44,
+              "total": 452.96,
+              "per_night": 452.96,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 616.02,
-              "per_night": 616.02,
+              "total": 484.9,
+              "per_night": 484.9,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 656.6,
-              "per_night": 656.6,
+              "total": 516.85,
+              "per_night": 516.85,
               "rooms_left": 1
             }
           ]
@@ -5517,8 +5365,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 242.54,
-            "per_night": 242.54,
+            "total": 230.57,
+            "per_night": 230.57,
             "rooms_left": 2
           },
           "rooms": [
@@ -5526,56 +5374,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 242.54,
-              "per_night": 242.54,
+              "total": 230.57,
+              "per_night": 230.57,
               "rooms_left": 2
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 292.62,
-              "per_night": 292.62,
+              "total": 278.18,
+              "per_night": 278.18,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 314.08,
-              "per_night": 314.08,
+              "total": 298.59,
+              "per_night": 298.59,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 478.63,
-              "per_night": 478.63,
+              "total": 455.02,
+              "per_night": 455.02,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 507.25,
-              "per_night": 507.25,
+              "total": 482.23,
+              "per_night": 482.23,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 550.18,
-              "per_night": 550.18,
+              "total": 523.04,
+              "per_night": 523.04,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 578.79,
-              "per_night": 578.79,
+              "total": 550.24,
+              "per_night": 550.24,
               "rooms_left": 1
             }
           ]
@@ -5589,8 +5437,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 238.87,
-            "per_night": 238.87,
+            "total": 204.66,
+            "per_night": 204.66,
             "rooms_left": 2
           },
           "rooms": [
@@ -5598,56 +5446,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 238.87,
-              "per_night": 238.87,
+              "total": 204.66,
+              "per_night": 204.66,
               "rooms_left": 2
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 286.78,
-              "per_night": 286.78,
+              "total": 245.72,
+              "per_night": 245.72,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 307.31,
-              "per_night": 307.31,
+              "total": 263.31,
+              "per_night": 263.31,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 464.73,
-              "per_night": 464.73,
+              "total": 398.19,
+              "per_night": 398.19,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 492.11,
-              "per_night": 492.11,
+              "total": 421.65,
+              "per_night": 421.65,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 526.33,
-              "per_night": 526.33,
+              "total": 450.97,
+              "per_night": 450.97,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 560.55,
-              "per_night": 560.55,
+              "total": 480.3,
+              "per_night": 480.3,
               "rooms_left": 1
             }
           ]
@@ -5661,8 +5509,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 238.53,
-            "per_night": 238.53,
+            "total": 204.37,
+            "per_night": 204.37,
             "rooms_left": 3
           },
           "rooms": [
@@ -5670,56 +5518,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 238.53,
-              "per_night": 238.53,
+              "total": 204.37,
+              "per_night": 204.37,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 286.37,
-              "per_night": 286.37,
+              "total": 245.37,
+              "per_night": 245.37,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 306.87,
-              "per_night": 306.87,
+              "total": 262.93,
+              "per_night": 262.93,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 464.07,
-              "per_night": 464.07,
+              "total": 397.62,
+              "per_night": 397.62,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 491.41,
-              "per_night": 491.41,
+              "total": 421.05,
+              "per_night": 421.05,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 491.41,
-              "per_night": 491.41,
+              "total": 421.05,
+              "per_night": 421.05,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 559.75,
-              "per_night": 559.75,
+              "total": 479.61,
+              "per_night": 479.61,
               "rooms_left": 1
             }
           ]
@@ -5733,8 +5581,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 279.14,
-            "per_night": 279.14,
+            "total": 239.17,
+            "per_night": 239.17,
             "rooms_left": 3
           },
           "rooms": [
@@ -5742,48 +5590,48 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 279.14,
-              "per_night": 279.14,
+              "total": 239.17,
+              "per_night": 239.17,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 347.38,
-              "per_night": 347.38,
+              "total": 297.65,
+              "per_night": 297.65,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 367.86,
-              "per_night": 367.86,
+              "total": 315.19,
+              "per_night": 315.19,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 518,
-              "per_night": 518,
+              "total": 443.84,
+              "per_night": 443.84,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 552.13,
-              "per_night": 552.13,
+              "total": 473.08,
+              "per_night": 473.08,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 579.43,
-              "per_night": 579.43,
+              "total": 496.46,
+              "per_night": 496.46,
               "rooms_left": 1
             }
           ]
@@ -5797,8 +5645,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 290.95,
-            "per_night": 290.95,
+            "total": 291.37,
+            "per_night": 291.37,
             "rooms_left": 3
           },
           "rooms": [
@@ -5806,48 +5654,48 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 290.95,
-              "per_night": 290.95,
+              "total": 291.37,
+              "per_night": 291.37,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 362.09,
-              "per_night": 362.09,
+              "total": 362.61,
+              "per_night": 362.61,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 383.43,
-              "per_night": 383.43,
+              "total": 383.98,
+              "per_night": 383.98,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 539.93,
-              "per_night": 539.93,
+              "total": 540.7,
+              "per_night": 540.7,
               "rooms_left": 1
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 575.5,
-              "per_night": 575.5,
+              "total": 576.32,
+              "per_night": 576.32,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 603.95,
-              "per_night": 603.95,
+              "total": 604.82,
+              "per_night": 604.82,
               "rooms_left": 1
             }
           ]
@@ -5861,8 +5709,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 218.99,
-            "per_night": 218.99,
+            "total": 219.3,
+            "per_night": 219.3,
             "rooms_left": 3
           },
           "rooms": [
@@ -5870,56 +5718,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 218.99,
-              "per_night": 218.99,
+              "total": 219.3,
+              "per_night": 219.3,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 265.58,
-              "per_night": 265.58,
+              "total": 265.96,
+              "per_night": 265.96,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 285.55,
-              "per_night": 285.55,
+              "total": 285.96,
+              "per_night": 285.96,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 438.64,
-              "per_night": 438.64,
+              "total": 439.27,
+              "per_night": 439.27,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 465.27,
-              "per_night": 465.27,
+              "total": 465.94,
+              "per_night": 465.94,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 498.55,
-              "per_night": 498.55,
+              "total": 499.26,
+              "per_night": 499.26,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 531.83,
-              "per_night": 531.83,
+              "total": 532.59,
+              "per_night": 532.59,
               "rooms_left": 1
             }
           ]
@@ -5928,73 +5776,13 @@
           "checkin": "2027-01-03",
           "checkout": "2027-01-04",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 225.32,
-            "per_night": 225.32,
-            "rooms_left": 2
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 225.32,
-              "per_night": 225.32,
-              "rooms_left": 2
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 271.85,
-              "per_night": 271.85,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 291.79,
-              "per_night": 291.79,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 444.66,
-              "per_night": 444.66,
-              "rooms_left": 3
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 471.25,
-              "per_night": 471.25,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 504.48,
-              "per_night": 504.48,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 537.71,
-              "per_night": 537.71,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/e26dfabfca8b01ef86626f098f43a32317967169886b17b9bc403aa____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia Map Data 200 m Terms +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Condition"
+          }
         },
         {
           "checkin": "2027-01-04",
@@ -6005,8 +5793,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 219.96,
-            "per_night": 219.96,
+            "total": 220.27,
+            "per_night": 220.27,
             "rooms_left": 3
           },
           "rooms": [
@@ -6014,40 +5802,112 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 219.96,
-              "per_night": 219.96,
+              "total": 220.27,
+              "per_night": 220.27,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 265.38,
-              "per_night": 265.38,
+              "total": 265.76,
+              "per_night": 265.76,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 284.84,
-              "per_night": 284.84,
+              "total": 285.25,
+              "per_night": 285.25,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 434.08,
-              "per_night": 434.08,
+              "total": 434.7,
+              "per_night": 434.7,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 460.03,
-              "per_night": 460.03,
+              "total": 460.69,
+              "per_night": 460.69,
+              "rooms_left": 2
+            },
+            {
+              "code": "TBSS",
+              "room": "جناح غرفتين سوبيريور",
+              "name_page": "Two bedrooms superior suite",
+              "total": 499.68,
+              "per_night": 499.68,
+              "rooms_left": 1
+            },
+            {
+              "code": "TBSSC",
+              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
+              "name_page": "Two bedrooms superior suite With City View",
+              "total": 525.67,
+              "per_night": 525.67,
+              "rooms_left": 1
+            }
+          ]
+        },
+        {
+          "checkin": "2027-01-05",
+          "checkout": "2027-01-06",
+          "nights": 1,
+          "status": "ok",
+          "cheapest": {
+            "code": "STD",
+            "room": "ستوديو",
+            "name_page": "Studio",
+            "total": 226.45,
+            "per_night": 226.45,
+            "rooms_left": 3
+          },
+          "rooms": [
+            {
+              "code": "STD",
+              "room": "ستوديو",
+              "name_page": "Studio",
+              "total": 226.45,
+              "per_night": 226.45,
+              "rooms_left": 3
+            },
+            {
+              "code": "OBA",
+              "room": "جناح",
+              "name_page": "Suite",
+              "total": 271.87,
+              "per_night": 271.87,
+              "rooms_left": null
+            },
+            {
+              "code": "OBACV",
+              "room": "جناح غرفة نوم مع إطلالة على المدينة",
+              "name_page": "One Bedroom Suite with City View",
+              "total": 291.33,
+              "per_night": 291.33,
+              "rooms_left": null
+            },
+            {
+              "code": "TBA",
+              "room": "جناح غرفتين",
+              "name_page": "Two Bedrooms Suite",
+              "total": 440.56,
+              "per_night": 440.56,
+              "rooms_left": 3
+            },
+            {
+              "code": "TBACV",
+              "room": "جناح غرفتين مع إطلالة على المدينة",
+              "name_page": "Two Bedrooms Suite with City View",
+              "total": 466.52,
+              "per_night": 466.52,
               "rooms_left": 2
             },
             {
@@ -6062,80 +5922,8 @@
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 524.91,
-              "per_night": 524.91,
-              "rooms_left": 1
-            }
-          ]
-        },
-        {
-          "checkin": "2027-01-05",
-          "checkout": "2027-01-06",
-          "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 226.12,
-            "per_night": 226.12,
-            "rooms_left": 3
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 226.12,
-              "per_night": 226.12,
-              "rooms_left": 3
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 271.47,
-              "per_night": 271.47,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 290.91,
-              "per_night": 290.91,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 439.93,
-              "per_night": 439.93,
-              "rooms_left": 3
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 465.85,
-              "per_night": 465.85,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 498.24,
-              "per_night": 498.24,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 530.64,
-              "per_night": 530.64,
+              "total": 531.4,
+              "per_night": 531.4,
               "rooms_left": 1
             }
           ]
@@ -6144,73 +5932,13 @@
           "checkin": "2027-01-06",
           "checkout": "2027-01-07",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 372.27,
-            "per_night": 372.27,
-            "rooms_left": 3
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 372.27,
-              "per_night": 372.27,
-              "rooms_left": 3
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 461.11,
-              "per_night": 461.11,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 532.19,
-              "per_night": 532.19,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 763.19,
-              "per_night": 763.19,
-              "rooms_left": 3
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 798.73,
-              "per_night": 798.73,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 852.03,
-              "per_night": 852.03,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 940.88,
-              "per_night": 940.88,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/e26dfabfca8b01ef86626f098f43a32317967172156b17ba9f8c85a____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia Map Data 200 m Terms +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Condition"
+          }
         },
         {
           "checkin": "2027-01-07",
@@ -6221,9 +5949,81 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
+            "total": 330.24,
+            "per_night": 330.24,
+            "rooms_left": 2
+          },
+          "rooms": [
+            {
+              "code": "STD",
+              "room": "ستوديو",
+              "name_page": "Studio",
+              "total": 330.24,
+              "per_night": 330.24,
+              "rooms_left": 2
+            },
+            {
+              "code": "OBA",
+              "room": "جناح",
+              "name_page": "Suite",
+              "total": 409.65,
+              "per_night": 409.65,
+              "rooms_left": null
+            },
+            {
+              "code": "OBACV",
+              "room": "جناح غرفة نوم مع إطلالة على المدينة",
+              "name_page": "One Bedroom Suite with City View",
+              "total": 475.83,
+              "per_night": 475.83,
+              "rooms_left": null
+            },
+            {
+              "code": "TBA",
+              "room": "جناح غرفتين",
+              "name_page": "Two Bedrooms Suite",
+              "total": 680.99,
+              "per_night": 680.99,
+              "rooms_left": 3
+            },
+            {
+              "code": "TBACV",
+              "room": "جناح غرفتين مع إطلالة على المدينة",
+              "name_page": "Two Bedrooms Suite with City View",
+              "total": 714.08,
+              "per_night": 714.08,
+              "rooms_left": 1
+            },
+            {
+              "code": "TBSS",
+              "room": "جناح غرفتين سوبيريور",
+              "name_page": "Two bedrooms superior suite",
+              "total": 760.41,
+              "per_night": 760.41,
+              "rooms_left": 1
+            },
+            {
+              "code": "TBSSC",
+              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
+              "name_page": "Two bedrooms superior suite With City View",
+              "total": 839.82,
+              "per_night": 839.82,
+              "rooms_left": 1
+            }
+          ]
+        },
+        {
+          "checkin": "2027-01-08",
+          "checkout": "2027-01-09",
+          "nights": 1,
+          "status": "ok",
+          "cheapest": {
+            "code": "STD",
+            "room": "ستوديو",
+            "name_page": "Studio",
             "total": 329.76,
             "per_night": 329.76,
-            "rooms_left": 2
+            "rooms_left": 3
           },
           "rooms": [
             {
@@ -6232,7 +6032,7 @@
               "name_page": "Studio",
               "total": 329.76,
               "per_night": 329.76,
-              "rooms_left": 2
+              "rooms_left": 3
             },
             {
               "code": "OBA",
@@ -6256,7 +6056,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 680.01,
               "per_night": 680.01,
-              "rooms_left": 3
+              "rooms_left": 2
             },
             {
               "code": "TBACV",
@@ -6285,8 +6085,8 @@
           ]
         },
         {
-          "checkin": "2027-01-08",
-          "checkout": "2027-01-09",
+          "checkin": "2027-01-09",
+          "checkout": "2027-01-10",
           "nights": 1,
           "status": "ok",
           "cheapest": {
@@ -6345,20 +6145,12 @@
               "total": 758.21,
               "per_night": 758.21,
               "rooms_left": 1
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 837.4,
-              "per_night": 837.4,
-              "rooms_left": 1
             }
           ]
         },
         {
-          "checkin": "2027-01-09",
-          "checkout": "2027-01-10",
+          "checkin": "2027-01-10",
+          "checkout": "2027-01-11",
           "nights": 1,
           "status": "ok",
           "cheapest": {
@@ -6421,8 +6213,8 @@
           ]
         },
         {
-          "checkin": "2027-01-10",
-          "checkout": "2027-01-11",
+          "checkin": "2027-01-11",
+          "checkout": "2027-01-12",
           "nights": 1,
           "status": "ok",
           "cheapest": {
@@ -6485,16 +6277,16 @@
           ]
         },
         {
-          "checkin": "2027-01-11",
-          "checkout": "2027-01-12",
+          "checkin": "2027-01-12",
+          "checkout": "2027-01-13",
           "nights": 1,
           "status": "ok",
           "cheapest": {
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 327.86,
-            "per_night": 327.86,
+            "total": 335.2,
+            "per_night": 335.2,
             "rooms_left": 3
           },
           "rooms": [
@@ -6502,55 +6294,55 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 327.86,
-              "per_night": 327.86,
+              "total": 335.2,
+              "per_night": 335.2,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 406.7,
-              "per_night": 406.7,
+              "total": 415.81,
+              "per_night": 415.81,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 472.4,
-              "per_night": 472.4,
+              "total": 482.98,
+              "per_night": 482.98,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 676.08,
-              "per_night": 676.08,
-              "rooms_left": 2
+              "total": 691.22,
+              "per_night": 691.22,
+              "rooms_left": 1
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 708.93,
-              "per_night": 708.93,
+              "total": 724.81,
+              "per_night": 724.81,
               "rooms_left": 1
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 754.92,
-              "per_night": 754.92,
+              "total": 771.83,
+              "per_night": 771.83,
               "rooms_left": 1
             }
           ]
         },
         {
-          "checkin": "2027-01-12",
-          "checkout": "2027-01-13",
+          "checkin": "2027-01-13",
+          "checkout": "2027-01-14",
           "nights": 1,
           "status": "ok",
           "cheapest": {
@@ -6613,16 +6405,16 @@
           ]
         },
         {
-          "checkin": "2027-01-13",
-          "checkout": "2027-01-14",
+          "checkin": "2027-01-14",
+          "checkout": "2027-01-15",
           "nights": 1,
           "status": "ok",
           "cheapest": {
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 334.23,
-            "per_night": 334.23,
+            "total": 326.9,
+            "per_night": 326.9,
             "rooms_left": 3
           },
           "rooms": [
@@ -6630,55 +6422,55 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 334.23,
-              "per_night": 334.23,
+              "total": 326.9,
+              "per_night": 326.9,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 414.6,
-              "per_night": 414.6,
+              "total": 405.52,
+              "per_night": 405.52,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 481.58,
-              "per_night": 481.58,
+              "total": 471.03,
+              "per_night": 471.03,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 689.21,
-              "per_night": 689.21,
+              "total": 674.11,
+              "per_night": 674.11,
               "rooms_left": 1
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 722.7,
-              "per_night": 722.7,
-              "rooms_left": 1
+              "total": 706.87,
+              "per_night": 706.87,
+              "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 769.59,
-              "per_night": 769.59,
+              "total": 752.73,
+              "per_night": 752.73,
               "rooms_left": 1
             }
           ]
         },
         {
-          "checkin": "2027-01-14",
-          "checkout": "2027-01-15",
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-16",
           "nights": 1,
           "status": "ok",
           "cheapest": {
@@ -6741,70 +6533,6 @@
           ]
         },
         {
-          "checkin": "2027-01-15",
-          "checkout": "2027-01-16",
-          "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 325.95,
-            "per_night": 325.95,
-            "rooms_left": 3
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 325.95,
-              "per_night": 325.95,
-              "rooms_left": 3
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 404.33,
-              "per_night": 404.33,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 469.65,
-              "per_night": 469.65,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 672.15,
-              "per_night": 672.15,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 704.81,
-              "per_night": 704.81,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 750.53,
-              "per_night": 750.53,
-              "rooms_left": 1
-            }
-          ]
-        },
-        {
           "checkin": "2027-01-16",
           "checkout": "2027-01-17",
           "nights": 1,
@@ -6813,8 +6541,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 273.29,
-            "per_night": 273.29,
+            "total": 273.69,
+            "per_night": 273.69,
             "rooms_left": 3
           },
           "rooms": [
@@ -6822,48 +6550,48 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 273.29,
-              "per_night": 273.29,
+              "total": 273.69,
+              "per_night": 273.69,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 338.52,
-              "per_night": 338.52,
+              "total": 339.01,
+              "per_night": 339.01,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 390.7,
-              "per_night": 390.7,
+              "total": 391.27,
+              "per_night": 391.27,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 560.28,
-              "per_night": 560.28,
+              "total": 561.1,
+              "per_night": 561.1,
               "rooms_left": 2
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 586.37,
-              "per_night": 586.37,
+              "total": 587.23,
+              "per_night": 587.23,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 625.51,
-              "per_night": 625.51,
+              "total": 626.42,
+              "per_night": 626.42,
               "rooms_left": 1
             }
           ]
@@ -6871,6 +6599,70 @@
         {
           "checkin": "2027-01-17",
           "checkout": "2027-01-18",
+          "nights": 1,
+          "status": "ok",
+          "cheapest": {
+            "code": "STD",
+            "room": "ستوديو",
+            "name_page": "Studio",
+            "total": 221.11,
+            "per_night": 221.11,
+            "rooms_left": 3
+          },
+          "rooms": [
+            {
+              "code": "STD",
+              "room": "ستوديو",
+              "name_page": "Studio",
+              "total": 221.11,
+              "per_night": 221.11,
+              "rooms_left": 3
+            },
+            {
+              "code": "OBA",
+              "room": "جناح",
+              "name_page": "Suite",
+              "total": 266.77,
+              "per_night": 266.77,
+              "rooms_left": null
+            },
+            {
+              "code": "OBACV",
+              "room": "جناح غرفة نوم مع إطلالة على المدينة",
+              "name_page": "One Bedroom Suite with City View",
+              "total": 286.34,
+              "per_night": 286.34,
+              "rooms_left": null
+            },
+            {
+              "code": "TBA",
+              "room": "جناح غرفتين",
+              "name_page": "Two Bedrooms Suite",
+              "total": 436.36,
+              "per_night": 436.36,
+              "rooms_left": 2
+            },
+            {
+              "code": "TBACV",
+              "room": "جناح غرفتين مع إطلالة على المدينة",
+              "name_page": "Two Bedrooms Suite with City View",
+              "total": 462.45,
+              "per_night": 462.45,
+              "rooms_left": 2
+            },
+            {
+              "code": "TBSS",
+              "room": "جناح غرفتين سوبيريور",
+              "name_page": "Two bedrooms superior suite",
+              "total": 495.06,
+              "per_night": 495.06,
+              "rooms_left": 1
+            }
+          ]
+        },
+        {
+          "checkin": "2027-01-18",
+          "checkout": "2027-01-19",
           "nights": 1,
           "status": "ok",
           "cheapest": {
@@ -6926,72 +6718,8 @@
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 494.33,
-              "per_night": 494.33,
-              "rooms_left": 1
-            }
-          ]
-        },
-        {
-          "checkin": "2027-01-18",
-          "checkout": "2027-01-19",
-          "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 220.47,
-            "per_night": 220.47,
-            "rooms_left": 3
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 220.47,
-              "per_night": 220.47,
-              "rooms_left": 3
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 265.99,
-              "per_night": 265.99,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 285.5,
-              "per_night": 285.5,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 435.08,
-              "per_night": 435.08,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 461.09,
-              "per_night": 461.09,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 500.11,
-              "per_night": 500.11,
+              "total": 500.85,
+              "per_night": 500.85,
               "rooms_left": 1
             }
           ]
@@ -7005,8 +6733,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 226.64,
-            "per_night": 226.64,
+            "total": 226.97,
+            "per_night": 226.97,
             "rooms_left": 2
           },
           "rooms": [
@@ -7014,56 +6742,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 226.64,
-              "per_night": 226.64,
+              "total": 226.97,
+              "per_night": 226.97,
               "rooms_left": 2
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 272.09,
-              "per_night": 272.09,
+              "total": 272.49,
+              "per_night": 272.49,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 291.57,
-              "per_night": 291.57,
+              "total": 292,
+              "per_night": 292,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 440.93,
-              "per_night": 440.93,
+              "total": 441.58,
+              "per_night": 441.58,
               "rooms_left": 2
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 466.91,
-              "per_night": 466.91,
+              "total": 467.59,
+              "per_night": 467.59,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 499.38,
-              "per_night": 499.38,
+              "total": 500.11,
+              "per_night": 500.11,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 531.85,
-              "per_night": 531.85,
+              "total": 532.63,
+              "per_night": 532.63,
               "rooms_left": 1
             }
           ]
@@ -7077,8 +6805,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 231.37,
-            "per_night": 231.37,
+            "total": 231.71,
+            "per_night": 231.71,
             "rooms_left": 1
           },
           "rooms": [
@@ -7086,56 +6814,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 231.37,
-              "per_night": 231.37,
+              "total": 231.71,
+              "per_night": 231.71,
               "rooms_left": 1
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 277.78,
-              "per_night": 277.78,
+              "total": 278.19,
+              "per_night": 278.19,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 297.67,
-              "per_night": 297.67,
+              "total": 298.11,
+              "per_night": 298.11,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 450.15,
-              "per_night": 450.15,
+              "total": 450.81,
+              "per_night": 450.81,
               "rooms_left": 2
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 476.66,
-              "per_night": 476.66,
+              "total": 477.37,
+              "per_night": 477.37,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 476.66,
-              "per_night": 476.66,
+              "total": 477.37,
+              "per_night": 477.37,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 542.96,
-              "per_night": 542.96,
+              "total": 543.76,
+              "per_night": 543.76,
               "rooms_left": 1
             }
           ]
@@ -7149,8 +6877,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 258.89,
-            "per_night": 258.89,
+            "total": 259.27,
+            "per_night": 259.27,
             "rooms_left": 2
           },
           "rooms": [
@@ -7158,56 +6886,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 258.89,
-              "per_night": 258.89,
+              "total": 259.27,
+              "per_night": 259.27,
               "rooms_left": 2
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 322.18,
-              "per_night": 322.18,
+              "total": 322.66,
+              "per_night": 322.66,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 341.17,
-              "per_night": 341.17,
+              "total": 341.68,
+              "per_night": 341.68,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 480.43,
-              "per_night": 480.43,
+              "total": 481.13,
+              "per_night": 481.13,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 512.07,
-              "per_night": 512.07,
+              "total": 512.83,
+              "per_night": 512.83,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 537.39,
-              "per_night": 537.39,
+              "total": 538.19,
+              "per_night": 538.19,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 569.04,
-              "per_night": 569.04,
+              "total": 569.88,
+              "per_night": 569.88,
               "rooms_left": 1
             }
           ]
@@ -7221,8 +6949,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 264.43,
-            "per_night": 264.43,
+            "total": 264.82,
+            "per_night": 264.82,
             "rooms_left": 2
           },
           "rooms": [
@@ -7230,48 +6958,48 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 264.43,
-              "per_night": 264.43,
+              "total": 264.82,
+              "per_night": 264.82,
               "rooms_left": 2
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 329.08,
-              "per_night": 329.08,
+              "total": 329.56,
+              "per_night": 329.56,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 348.47,
-              "per_night": 348.47,
+              "total": 348.99,
+              "per_night": 348.99,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 490.71,
-              "per_night": 490.71,
+              "total": 491.43,
+              "per_night": 491.43,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 523.04,
-              "per_night": 523.04,
+              "total": 523.81,
+              "per_night": 523.81,
               "rooms_left": 2
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 581.22,
-              "per_night": 581.22,
+              "total": 582.08,
+              "per_night": 582.08,
               "rooms_left": 1
             }
           ]
@@ -7285,8 +7013,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 212.39,
-            "per_night": 212.39,
+            "total": 212.71,
+            "per_night": 212.71,
             "rooms_left": 2
           },
           "rooms": [
@@ -7294,48 +7022,48 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 212.39,
-              "per_night": 212.39,
+              "total": 212.71,
+              "per_night": 212.71,
               "rooms_left": 2
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 257.58,
-              "per_night": 257.58,
+              "total": 257.96,
+              "per_night": 257.96,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 276.95,
-              "per_night": 276.95,
+              "total": 277.36,
+              "per_night": 277.36,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 425.43,
-              "per_night": 425.43,
+              "total": 426.06,
+              "per_night": 426.06,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 451.25,
-              "per_night": 451.25,
+              "total": 451.92,
+              "per_night": 451.92,
               "rooms_left": 2
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 515.81,
-              "per_night": 515.81,
+              "total": 516.57,
+              "per_night": 516.57,
               "rooms_left": 1
             }
           ]
@@ -7349,8 +7077,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 218.52,
-            "per_night": 218.52,
+            "total": 218.85,
+            "per_night": 218.85,
             "rooms_left": 2
           },
           "rooms": [
@@ -7358,48 +7086,48 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 218.52,
-              "per_night": 218.52,
+              "total": 218.85,
+              "per_night": 218.85,
               "rooms_left": 2
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 263.65,
-              "per_night": 263.65,
+              "total": 264.04,
+              "per_night": 264.04,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 282.98,
-              "per_night": 282.98,
+              "total": 283.4,
+              "per_night": 283.4,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 431.24,
-              "per_night": 431.24,
+              "total": 431.88,
+              "per_night": 431.88,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 457.03,
-              "per_night": 457.03,
+              "total": 457.71,
+              "per_night": 457.71,
               "rooms_left": 2
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 521.49,
-              "per_night": 521.49,
+              "total": 522.26,
+              "per_night": 522.26,
               "rooms_left": 1
             }
           ]
@@ -7413,8 +7141,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 208.42,
-            "per_night": 208.42,
+            "total": 208.73,
+            "per_night": 208.73,
             "rooms_left": 3
           },
           "rooms": [
@@ -7422,48 +7150,48 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 208.42,
-              "per_night": 208.42,
+              "total": 208.73,
+              "per_night": 208.73,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 251.46,
-              "per_night": 251.46,
+              "total": 251.83,
+              "per_night": 251.83,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 269.91,
-              "per_night": 269.91,
+              "total": 270.31,
+              "per_night": 270.31,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 411.31,
-              "per_night": 411.31,
+              "total": 411.92,
+              "per_night": 411.92,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 435.91,
-              "per_night": 435.91,
+              "total": 436.55,
+              "per_night": 436.55,
               "rooms_left": 2
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 497.39,
-              "per_night": 497.39,
+              "total": 498.13,
+              "per_night": 498.13,
               "rooms_left": 1
             }
           ]
@@ -7471,6 +7199,70 @@
         {
           "checkin": "2027-01-26",
           "checkout": "2027-01-27",
+          "nights": 1,
+          "status": "ok",
+          "cheapest": {
+            "code": "STD",
+            "room": "ستوديو",
+            "name_page": "Studio",
+            "total": 214.57,
+            "per_night": 214.57,
+            "rooms_left": 3
+          },
+          "rooms": [
+            {
+              "code": "STD",
+              "room": "ستوديو",
+              "name_page": "Studio",
+              "total": 214.57,
+              "per_night": 214.57,
+              "rooms_left": 3
+            },
+            {
+              "code": "OBA",
+              "room": "جناح",
+              "name_page": "Suite",
+              "total": 257.61,
+              "per_night": 257.61,
+              "rooms_left": null
+            },
+            {
+              "code": "OBACV",
+              "room": "جناح غرفة نوم مع إطلالة على المدينة",
+              "name_page": "One Bedroom Suite with City View",
+              "total": 276.05,
+              "per_night": 276.05,
+              "rooms_left": null
+            },
+            {
+              "code": "TBA",
+              "room": "جناح غرفتين",
+              "name_page": "Two Bedrooms Suite",
+              "total": 417.46,
+              "per_night": 417.46,
+              "rooms_left": 3
+            },
+            {
+              "code": "TBACV",
+              "room": "جناح غرفتين مع إطلالة على المدينة",
+              "name_page": "Two Bedrooms Suite with City View",
+              "total": 442.06,
+              "per_night": 442.06,
+              "rooms_left": 2
+            },
+            {
+              "code": "TBSSC",
+              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
+              "name_page": "Two bedrooms superior suite With City View",
+              "total": 503.54,
+              "per_night": 503.54,
+              "rooms_left": 1
+            }
+          ]
+        },
+        {
+          "checkin": "2027-01-27",
+          "checkout": "2027-01-28",
           "nights": 1,
           "status": "ok",
           "cheapest": {
@@ -7533,70 +7325,6 @@
           ]
         },
         {
-          "checkin": "2027-01-27",
-          "checkout": "2027-01-28",
-          "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 213.94,
-            "per_night": 213.94,
-            "rooms_left": 3
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 213.94,
-              "per_night": 213.94,
-              "rooms_left": 3
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 256.85,
-              "per_night": 256.85,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 275.24,
-              "per_night": 275.24,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 416.22,
-              "per_night": 416.22,
-              "rooms_left": 3
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 440.74,
-              "per_night": 440.74,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 502.04,
-              "per_night": 502.04,
-              "rooms_left": 1
-            }
-          ]
-        },
-        {
           "checkin": "2027-01-28",
           "checkout": "2027-01-29",
           "nights": 1,
@@ -7605,8 +7333,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 250.34,
-            "per_night": 250.34,
+            "total": 250.72,
+            "per_night": 250.72,
             "rooms_left": 2
           },
           "rooms": [
@@ -7614,56 +7342,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 250.34,
-              "per_night": 250.34,
+              "total": 250.72,
+              "per_night": 250.72,
               "rooms_left": 2
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 311.55,
-              "per_night": 311.55,
+              "total": 312.01,
+              "per_night": 312.01,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 329.91,
-              "per_night": 329.91,
+              "total": 330.4,
+              "per_night": 330.4,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 464.57,
-              "per_night": 464.57,
+              "total": 465.26,
+              "per_night": 465.26,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 495.18,
-              "per_night": 495.18,
+              "total": 495.91,
+              "per_night": 495.91,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 519.66,
-              "per_night": 519.66,
+              "total": 520.43,
+              "per_night": 520.43,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 550.26,
-              "per_night": 550.26,
+              "total": 551.08,
+              "per_night": 551.08,
               "rooms_left": 1
             }
           ]
@@ -7677,8 +7405,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 351.32,
-            "per_night": 351.32,
+            "total": 351.84,
+            "per_night": 351.84,
             "rooms_left": 3
           },
           "rooms": [
@@ -7686,56 +7414,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 351.32,
-              "per_night": 351.32,
+              "total": 351.84,
+              "per_night": 351.84,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 437.22,
-              "per_night": 437.22,
+              "total": 437.87,
+              "per_night": 437.87,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 462.99,
-              "per_night": 462.99,
+              "total": 463.68,
+              "per_night": 463.68,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 651.96,
-              "per_night": 651.96,
+              "total": 652.93,
+              "per_night": 652.93,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 694.91,
-              "per_night": 694.91,
+              "total": 695.95,
+              "per_night": 695.95,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 729.27,
-              "per_night": 729.27,
+              "total": 730.36,
+              "per_night": 730.36,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 772.22,
-              "per_night": 772.22,
+              "total": 773.37,
+              "per_night": 773.37,
               "rooms_left": 1
             }
           ]
@@ -7749,8 +7477,8 @@
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 282.18,
-            "per_night": 282.18,
+            "total": 282.6,
+            "per_night": 282.6,
             "rooms_left": 3
           },
           "rooms": [
@@ -7758,56 +7486,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 282.18,
-              "per_night": 282.18,
+              "total": 282.6,
+              "per_night": 282.6,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 342.22,
-              "per_night": 342.22,
+              "total": 342.73,
+              "per_night": 342.73,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 367.95,
-              "per_night": 367.95,
+              "total": 368.5,
+              "per_night": 368.5,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 565.22,
-              "per_night": 565.22,
+              "total": 566.06,
+              "per_night": 566.06,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 599.53,
-              "per_night": 599.53,
+              "total": 600.42,
+              "per_night": 600.42,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 642.41,
-              "per_night": 642.41,
+              "total": 643.37,
+              "per_night": 643.37,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 685.3,
-              "per_night": 685.3,
+              "total": 686.32,
+              "per_night": 686.32,
               "rooms_left": 1
             }
           ]
@@ -7815,6 +7543,78 @@
         {
           "checkin": "2027-01-31",
           "checkout": "2027-02-01",
+          "nights": 1,
+          "status": "ok",
+          "cheapest": {
+            "code": "STD",
+            "room": "ستوديو",
+            "name_page": "Studio",
+            "total": 290.76,
+            "per_night": 290.76,
+            "rooms_left": 3
+          },
+          "rooms": [
+            {
+              "code": "STD",
+              "room": "ستوديو",
+              "name_page": "Studio",
+              "total": 290.76,
+              "per_night": 290.76,
+              "rooms_left": 3
+            },
+            {
+              "code": "OBA",
+              "room": "جناح",
+              "name_page": "Suite",
+              "total": 350.8,
+              "per_night": 350.8,
+              "rooms_left": null
+            },
+            {
+              "code": "OBACV",
+              "room": "جناح غرفة نوم مع إطلالة على المدينة",
+              "name_page": "One Bedroom Suite with City View",
+              "total": 376.53,
+              "per_night": 376.53,
+              "rooms_left": null
+            },
+            {
+              "code": "TBA",
+              "room": "جناح غرفتين",
+              "name_page": "Two Bedrooms Suite",
+              "total": 573.8,
+              "per_night": 573.8,
+              "rooms_left": 3
+            },
+            {
+              "code": "TBACV",
+              "room": "جناح غرفتين مع إطلالة على المدينة",
+              "name_page": "Two Bedrooms Suite with City View",
+              "total": 608.1,
+              "per_night": 608.1,
+              "rooms_left": 2
+            },
+            {
+              "code": "TBSS",
+              "room": "جناح غرفتين سوبيريور",
+              "name_page": "Two bedrooms superior suite",
+              "total": 650.99,
+              "per_night": 650.99,
+              "rooms_left": 1
+            },
+            {
+              "code": "TBSSC",
+              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
+              "name_page": "Two bedrooms superior suite With City View",
+              "total": 693.87,
+              "per_night": 693.87,
+              "rooms_left": 1
+            }
+          ]
+        },
+        {
+          "checkin": "2027-02-01",
+          "checkout": "2027-02-02",
           "nights": 1,
           "status": "ok",
           "cheapest": {
@@ -7870,8 +7670,8 @@
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 650.02,
-              "per_night": 650.02,
+              "total": 658.58,
+              "per_night": 658.58,
               "rooms_left": 1
             },
             {
@@ -7885,16 +7685,16 @@
           ]
         },
         {
-          "checkin": "2027-02-01",
-          "checkout": "2027-02-02",
+          "checkin": "2027-02-02",
+          "checkout": "2027-02-03",
           "nights": 1,
           "status": "ok",
           "cheapest": {
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 289.89,
-            "per_night": 289.89,
+            "total": 298.44,
+            "per_night": 298.44,
             "rooms_left": 3
           },
           "rooms": [
@@ -7902,40 +7702,40 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 289.89,
-              "per_night": 289.89,
+              "total": 298.44,
+              "per_night": 298.44,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 349.75,
-              "per_night": 349.75,
+              "total": 358.3,
+              "per_night": 358.3,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 375.4,
-              "per_night": 375.4,
+              "total": 383.95,
+              "per_night": 383.95,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 572.08,
-              "per_night": 572.08,
+              "total": 580.63,
+              "per_night": 580.63,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 606.29,
-              "per_night": 606.29,
+              "total": 614.84,
+              "per_night": 614.84,
               "rooms_left": 2
             },
             {
@@ -7950,15 +7750,15 @@
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 691.8,
-              "per_night": 691.8,
+              "total": 700.35,
+              "per_night": 700.35,
               "rooms_left": 1
             }
           ]
         },
         {
-          "checkin": "2027-02-02",
-          "checkout": "2027-02-03",
+          "checkin": "2027-02-03",
+          "checkout": "2027-02-04",
           "nights": 1,
           "status": "ok",
           "cheapest": {
@@ -8014,8 +7814,8 @@
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 656.61,
-              "per_night": 656.61,
+              "total": 613.92,
+              "per_night": 613.92,
               "rooms_left": 1
             },
             {
@@ -8029,16 +7829,16 @@
           ]
         },
         {
-          "checkin": "2027-02-03",
-          "checkout": "2027-02-04",
+          "checkin": "2027-02-04",
+          "checkout": "2027-02-05",
           "nights": 1,
           "status": "ok",
           "cheapest": {
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 297.54,
-            "per_night": 297.54,
+            "total": 348.7,
+            "per_night": 348.7,
             "rooms_left": 3
           },
           "rooms": [
@@ -8046,63 +7846,63 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 297.54,
-              "per_night": 297.54,
+              "total": 348.7,
+              "per_night": 348.7,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 357.22,
-              "per_night": 357.22,
+              "total": 433.96,
+              "per_night": 433.96,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 382.8,
-              "per_night": 382.8,
+              "total": 459.53,
+              "per_night": 459.53,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 578.89,
-              "per_night": 578.89,
+              "total": 647.1,
+              "per_night": 647.1,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 612.99,
-              "per_night": 612.99,
+              "total": 689.72,
+              "per_night": 689.72,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 612.99,
-              "per_night": 612.99,
+              "total": 723.83,
+              "per_night": 723.83,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 698.25,
-              "per_night": 698.25,
+              "total": 766.46,
+              "per_night": 766.46,
               "rooms_left": 1
             }
           ]
         },
         {
-          "checkin": "2027-02-04",
-          "checkout": "2027-02-05",
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-06",
           "nights": 1,
           "status": "ok",
           "cheapest": {
@@ -8173,16 +7973,16 @@
           ]
         },
         {
-          "checkin": "2027-02-05",
-          "checkout": "2027-02-06",
+          "checkin": "2027-02-06",
+          "checkout": "2027-02-07",
           "nights": 1,
           "status": "ok",
           "cheapest": {
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 347.65,
-            "per_night": 347.65,
+            "total": 279.65,
+            "per_night": 279.65,
             "rooms_left": 3
           },
           "rooms": [
@@ -8190,56 +7990,56 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 347.65,
-              "per_night": 347.65,
+              "total": 279.65,
+              "per_night": 279.65,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 432.65,
-              "per_night": 432.65,
+              "total": 339.15,
+              "per_night": 339.15,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 458.15,
-              "per_night": 458.15,
+              "total": 364.65,
+              "per_night": 364.65,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 645.15,
-              "per_night": 645.15,
+              "total": 560.15,
+              "per_night": 560.15,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 687.65,
-              "per_night": 687.65,
+              "total": 594.15,
+              "per_night": 594.15,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 721.65,
-              "per_night": 721.65,
+              "total": 636.65,
+              "per_night": 636.65,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 764.15,
-              "per_night": 764.15,
+              "total": 679.15,
+              "per_night": 679.15,
               "rooms_left": 1
             }
           ]
@@ -8247,5 +8047,5 @@
       ]
     }
   },
-  "summary": "shafa: 59/60 windows ok | zahra: 59/60 windows ok"
+  "summary": "shafa: 60/60 windows ok | zahra: 56/60 windows ok"
 }
