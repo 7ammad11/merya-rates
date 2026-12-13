@@ -6,11 +6,21 @@ on:
     # ~1.5h scrape still finishes before Respond.io re-syncs at 09:00 Riyadh.
     # After Riyadh midnight, so the page's "today" is the right date.
     - cron: '17 21 * * *'
+  push:
+    # On-time start: the Merya Rate Monitor cloud routine appends a line to this file
+    # around 04:30 Riyadh (GitHub does not delay push runs). The schedule above stays
+    # as a fallback and skips itself if today's rates already exist.
+    branches: [main]
+    paths: ['trigger/run-now.txt']
   workflow_dispatch:
     inputs:
       days:
         description: 'Nights ahead to price (blank = 60)'
         required: false
+
+concurrency:
+  group: merya-rates
+  cancel-in-progress: false
 
 jobs:
   scrape:
@@ -18,11 +28,33 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # A late scheduled run skips if rates.json was already generated today (Riyadh date).
+      - name: Skip if today's rates exist
+        id: g
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import json, os, datetime as dt
+          ksa = dt.timezone(dt.timedelta(hours=3))
+          today = dt.datetime.now(ksa).date()
+          try:
+              g = json.load(open("rates.json"))["generated_at"]
+              done = dt.datetime.fromisoformat(g.replace("Z", "+00:00")).astimezone(ksa).date() == today
+          except Exception:
+              done = False
+          skip = os.environ["EVENT"] == "schedule" and done
+          print(f"event={os.environ['EVENT']} today={today} done={done} skip={skip}")
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"skip={'true' if skip else 'false'}\n")
+          PY
+
       - uses: actions/setup-node@v4
+        if: steps.g.outputs.skip != 'true'
         with:
           node-version: '20'
 
       - name: Install Playwright
+        if: steps.g.outputs.skip != 'true'
         run: |
           npm init -y
           npm i playwright@1.49.1
@@ -30,13 +62,14 @@ jobs:
 
       - name: Scrape rates
         id: scrape
+        if: steps.g.outputs.skip != 'true'
         continue-on-error: true
         env:
           DAYS_AHEAD: ${{ inputs.days }}
         run: node scrape.js
 
       - name: Upload screenshots
-        if: always()
+        if: always() && steps.g.outputs.skip != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: screenshots
@@ -44,15 +77,16 @@ jobs:
           if-no-files-found: ignore
 
       - name: Build rates page
-        if: always()
+        if: always() && steps.g.outputs.skip != 'true'
         continue-on-error: true
         run: node make-page.js
 
       - name: Commit rates.json
-        if: always()
+        if: always() && steps.g.outputs.skip != 'true'
         run: |
           git config user.name  'merya-bot'
           git config user.email 'bot@users.noreply.github.com'
           git add rates.json docs || true
           git commit -m 'rates update' || echo 'no change'
+          git pull --rebase -q || true
           git push || true
