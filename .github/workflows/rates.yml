@@ -26,7 +26,11 @@ jobs:
   scrape:
     runs-on: ubuntu-latest
     steps:
+      # latest main, not the commit that queued this run: a run that waited behind
+      # another one must see the rates that run just published
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       # A late scheduled run skips if rates.json was already generated today (Riyadh date).
       - name: Skip if today's rates exist
