@@ -74,6 +74,9 @@ const RETRY_PASSES = 6;
 const RETRY_PAUSE = 5 * 60000; // breather when most nights failed (engine down)
 const START = Date.now();
 const RETRY_DEADLINE = START + 180 * 60000;
+// first look: each branch gets this long, so a dead engine cannot eat the whole
+// run or starve the second branch. Nights not reached go to the retry passes
+const BRANCH_TIME = 80 * 60000;
 
 // ───────────────────────────── helpers ─────────────────────────────
 
@@ -267,6 +270,7 @@ async function priceWindow(browser, s, b, code, w) {
 async function scrapeBranch(browser, code) {
   const b = BRANCHES[code];
   const windows = new Array(WINDOWS.length);
+  const stop = Date.now() + BRANCH_TIME;
   let next = 0;
 
   // each worker keeps one warm session for all its nights
@@ -275,7 +279,10 @@ async function scrapeBranch(browser, code) {
     try {
       while (next < WINDOWS.length) {
         const i = next++;
-        windows[i] = await priceWindow(browser, s, b, code, WINDOWS[i]);
+        windows[i] = Date.now() < stop
+          ? await priceWindow(browser, s, b, code, WINDOWS[i])
+          : { checkin: ymd(addDays(WINDOWS[i].in)), checkout: ymd(addDays(WINDOWS[i].in + WINDOWS[i].nights)),
+              nights: WINDOWS[i].nights, status: 'error', error: 'time_limit', cheapest: null, rooms: [] };
       }
     } finally {
       await s.ctx.close().catch(() => {});
