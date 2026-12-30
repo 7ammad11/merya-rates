@@ -110,8 +110,9 @@ async function openSession(browser) {
 function roomsReply(page, t0) {
   return page.waitForResponse(r => r.url().includes('/occupancywiserate/'), { timeout: 60000 })
     .then(async r => {
-      await r.finished().catch(() => {});
-      return { ms: Date.now() - t0, status: r.status() };
+      const body = await r.text().catch(() => '');
+      return { ms: Date.now() - t0, status: r.status(), size: body.length,
+        rooms: (body.match(/roomseq=/g) || []).length };
     })
     .catch(() => null);
 }
@@ -143,15 +144,19 @@ async function searchWindow(page, b, checkin, checkout, shotTag) {
       { waitUntil: 'domcontentloaded', timeout: 60000 });
     got = await Promise.race([reply, sleep(REPLY_WAIT).then(() => null)]);
   }
-  // the answer is drawn into the page right after it arrives
-  await page.waitForSelector('[roomseq]', { state: 'attached', timeout: got ? 8000 : 1000 }).catch(() => {});
+  // the answer is drawn into the page right after it arrives; the page may also
+  // redirect itself and ask again, so an empty answer gets a short wait too
+  await page.waitForSelector('[roomseq]', { state: 'attached',
+    timeout: !got ? 1000 : got.rooms ? 15000 : 8000 }).catch(() => {});
 
   if (!(await page.$('[roomseq]'))) {
     // screenshots only for empty results — 120 full-page shots per run is too many
     await page.screenshot({ path: 'shot-' + shotTag + '.png', fullPage: true, timeout: 10000 }).catch(() => {});
     const txt = await page.evaluate(() =>
       document.body.innerText.replace(/\s+/g, ' ').slice(0, 240)).catch(() => '');
-    // answered without rooms = really no rooms; not answered = we do not know
+    // not answered = we do not know. Answered without rooms is not proof of a
+    // sold-out night either: the engine also sends empty answers for open nights
+    // (seen 2026-12-30), so empties are searched again too
     const answered = got && got.status === 200;
     return { rooms: [], note: answered ? 'no_rooms' : 'error', reply: got,
       url: page.url().slice(0, 120), page_text: txt };
@@ -236,10 +241,9 @@ async function priceWindow(browser, s, b, code, w) {
     } catch (e) {
       r = { rooms: [], note: 'error', error: String(e).slice(0, 200) };
     }
-    tries.push(r.reply ? r.reply.ms + 'ms/' + r.reply.status : (r.error ? 'fail' : 'hang'));
+    tries.push(r.reply ? [r.reply.ms + 'ms', r.reply.status, r.reply.size + 'b', r.reply.rooms + 'r'].join('/')
+      : (r.error ? 'fail' : 'hang'));
     if (r.note === 'ok') break;
-    // an answered empty list is checked once more, then believed
-    if (r.note === 'no_rooms' && n >= 2) break;
     if (n === 1) {
       await s.page.close().catch(() => {});
       s.page = await s.ctx.newPage();
@@ -290,8 +294,8 @@ async function scrapeBranch(browser, code) {
   };
 }
 
-// second look at every night the engine never answered. Nights it answered as
-// empty were already checked twice; one that now has an answer is replaced
+// second look at every night without rooms: unanswered ones on every pass,
+// ones answered as empty on the first two passes only (some are really sold out)
 async function retryEmpty(browser, out) {
   for (let pass = 1; pass <= RETRY_PASSES; pass++) {
     const todo = [];
@@ -299,7 +303,7 @@ async function retryEmpty(browser, out) {
     for (const code of Object.keys(out.branches)) {
       (out.branches[code].windows || []).forEach((w, i) => {
         total++;
-        if (w.status === 'error') todo.push([code, i]);
+        if (w.status === 'error' || (w.status === 'no_rooms' && pass <= 2)) todo.push([code, i]);
       });
     }
     if (!todo.length || Date.now() > RETRY_DEADLINE) break;
@@ -312,10 +316,11 @@ async function retryEmpty(browser, out) {
       if (Date.now() > RETRY_DEADLINE) break;
       tried++;
       const w = await priceWindow(browser, s, BRANCHES[code], code, WINDOWS[i]);
-      if (w.status !== 'error') { out.branches[code].windows[i] = w; fixed++; }
+      if (w.status === 'ok') fixed++;
+      if (w.status !== 'error') out.branches[code].windows[i] = w;
     }
     await s.ctx.close().catch(() => {});
-    console.log('retry pass ' + pass + ': ' + fixed + ' answered of ' + tried + ' tried, ' + todo.length + ' open');
+    console.log('retry pass ' + pass + ': ' + fixed + ' fixed of ' + tried + ' tried, ' + todo.length + ' open');
   }
 }
 
