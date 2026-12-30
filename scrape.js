@@ -62,13 +62,15 @@ const WINDOWS = Array.from({ length: DAYS_AHEAD }, (_, i) => ({ in: i + 1, night
 // lists (and an F5 503) for nights that do have rooms — tested 2026-10-28
 const WORKERS = 1;
 
-// how long to wait for the room list. On slow days the engine needs ~30s or
-// more (seen 2026-12-29), and a short wait recorded open nights as no_rooms
-const ROOMS_WAIT = 45000;
-const RETRY_WAIT = 90000;
-// nights still empty after the first pass are searched again at the end,
-// until the run is 3 hours old, so it still finishes before the 09:00 sync
-const RETRY_PASSES = 2;
+// The room list comes from one background request (occupancywiserate). It
+// normally answers in 1-10s but sometimes hangs and never answers (seen
+// 2026-12-30: 82s with no reply, then 1s for the next search). Waiting longer
+// does not help, so give up early and search again.
+const REPLY_WAIT = 20000;
+const ATTEMPTS = 3;
+// nights still unanswered are searched again at the end, until the run is
+// 3 hours old, so it still finishes before the 09:00 sync
+const RETRY_PASSES = 6;
 const RETRY_PAUSE = 5 * 60000; // breather when most nights failed (engine down)
 const START = Date.now();
 const RETRY_DEADLINE = START + 180 * 60000;
@@ -99,9 +101,28 @@ function round2(n) { return Math.round(n * 100) / 100; }
 
 // ───────────────────────────── scrape ─────────────────────────────
 
-async function searchWindow(page, b, checkin, checkout, shotTag, roomsWait) {
+async function openSession(browser) {
+  const ctx = await browser.newContext({ viewport: { width: 1440, height: 2400 } });
+  return { ctx, page: await ctx.newPage() };
+}
+
+// resolves once the room list request is answered; null if it never is
+function roomsReply(page, t0) {
+  return page.waitForResponse(r => r.url().includes('/occupancywiserate/'), { timeout: 60000 })
+    .then(async r => {
+      await r.finished().catch(() => {});
+      return { ms: Date.now() - t0, status: r.status() };
+    })
+    .catch(() => null);
+}
+
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function searchWindow(page, b, checkin, checkout, shotTag) {
   await page.goto(BASE + b.key, { waitUntil: 'domcontentloaded', timeout: 60000 });
 
+  let t0 = Date.now();
+  let reply = roomsReply(page, t0);
   await page.evaluate(([ci, co]) => {
     const f = Array.from(document.forms).find(x => x.elements['checkInMysql']);
     if (!f) throw new Error('search_form_not_found');
@@ -110,29 +131,30 @@ async function searchWindow(page, b, checkin, checkout, shotTag, roomsWait) {
     f.submit();
   }, [checkin, checkout]);
 
-  // the engine lands on /selectroom/ and may then redirect itself to
-  // /filterHotel/; checking for rooms mid-redirect finds none
-  await page.waitForURL(/\/selectroom\//, { timeout: 60000 }).catch(() => {});
-  await page.waitForLoadState('networkidle', { timeout: 60000 }).catch(() => {});
-  await page.waitForSelector('[roomseq]', { timeout: roomsWait }).catch(() => {});
+  await page.waitForURL(/\/selectroom\//, { timeout: 30000 }).catch(() => {});
+  let got = await Promise.race([reply, sleep(REPLY_WAIT).then(() => null)]);
 
   // some properties only render the room list behind an explicit hotel filter
-  if (!(await page.$('[roomseq]'))) {
-    const u = page.url();
-    if (u.indexOf('/selectroom/') >= 0 && u.indexOf('filterHotel') < 0) {
-      await page.goto(u.replace(/\/$/, '') + '/filterHotel/' + b.hotelId,
-        { waitUntil: 'domcontentloaded', timeout: 60000 });
-      await page.waitForLoadState('networkidle', { timeout: 45000 }).catch(() => {});
-      await page.waitForSelector('[roomseq]', { timeout: roomsWait }).catch(() => {});
-    }
+  const u = page.url();
+  if (!got && u.indexOf('/selectroom/') >= 0 && u.indexOf('filterHotel') < 0) {
+    t0 = Date.now();
+    reply = roomsReply(page, t0);
+    await page.goto(u.replace(/\/$/, '') + '/filterHotel/' + b.hotelId,
+      { waitUntil: 'domcontentloaded', timeout: 60000 });
+    got = await Promise.race([reply, sleep(REPLY_WAIT).then(() => null)]);
   }
+  // the answer is drawn into the page right after it arrives
+  await page.waitForSelector('[roomseq]', { state: 'attached', timeout: got ? 8000 : 1000 }).catch(() => {});
 
   if (!(await page.$('[roomseq]'))) {
     // screenshots only for empty results — 120 full-page shots per run is too many
-    await page.screenshot({ path: 'shot-' + shotTag + '.png', fullPage: true }).catch(() => {});
+    await page.screenshot({ path: 'shot-' + shotTag + '.png', fullPage: true, timeout: 10000 }).catch(() => {});
     const txt = await page.evaluate(() =>
-      document.body.innerText.replace(/\s+/g, ' ').slice(0, 240));
-    return { rooms: [], note: 'no_rooms', url: page.url().slice(0, 120), page_text: txt };
+      document.body.innerText.replace(/\s+/g, ' ').slice(0, 240)).catch(() => '');
+    // answered without rooms = really no rooms; not answered = we do not know
+    const answered = got && got.status === 200;
+    return { rooms: [], note: answered ? 'no_rooms' : 'error', reply: got,
+      url: page.url().slice(0, 120), page_text: txt };
   }
 
   const raw = await page.evaluate(() => {
@@ -197,20 +219,43 @@ async function searchWindow(page, b, checkin, checkout, shotTag, roomsWait) {
   }
 
   const rooms = Object.values(best).sort((a, b) => a.total - b.total);
-  return { rooms, note: rooms.length ? 'ok' : 'no_rooms', url: page.url().slice(0, 120) };
+  return { rooms, note: rooms.length ? 'ok' : 'no_rooms', reply: got, url: page.url().slice(0, 120) };
 }
 
-async function priceWindow(page, b, code, w, roomsWait = ROOMS_WAIT) {
+// one night, searched up to ATTEMPTS times. `s` is the shared warm session; a
+// hung search gets a new tab first, then a completely new session
+async function priceWindow(browser, s, b, code, w) {
   const checkin = ymd(addDays(w.in));
   const checkout = ymd(addDays(w.in + w.nights));
-  // an empty list is sometimes a timing miss, not a sold-out night:
-  // retryEmpty() searches it again after the first pass
-  const r = await searchWindow(page, b, checkin, checkout, code + '-' + w.in, roomsWait);
+  const tag = code + '-' + w.in;
+  const tries = [];
+  let r;
+  for (let n = 1; n <= ATTEMPTS; n++) {
+    try {
+      r = await searchWindow(s.page, b, checkin, checkout, tag);
+    } catch (e) {
+      r = { rooms: [], note: 'error', error: String(e).slice(0, 200) };
+    }
+    tries.push(r.reply ? r.reply.ms + 'ms/' + r.reply.status : (r.error ? 'fail' : 'hang'));
+    if (r.note === 'ok') break;
+    // an answered empty list is checked once more, then believed
+    if (r.note === 'no_rooms' && n >= 2) break;
+    if (n === 1) {
+      await s.page.close().catch(() => {});
+      s.page = await s.ctx.newPage();
+    } else {
+      await s.ctx.close().catch(() => {});
+      Object.assign(s, await openSession(browser));
+    }
+  }
+  console.log(checkin + ' ' + code + ' ' + r.note + ' ' + r.rooms.length + ' rooms [' + tries.join(', ') + ']');
   return {
     checkin, checkout, nights: w.nights,
     status: r.note,
+    error: r.note === 'error' ? (r.error || 'engine_no_reply') : undefined,
     cheapest: r.rooms[0] || null,
     rooms: r.rooms,
+    engine: tries.join(', '),
     debug: r.note === 'ok' ? undefined : { url: r.url, page_text: r.page_text }
   };
 }
@@ -220,32 +265,16 @@ async function scrapeBranch(browser, code) {
   const windows = new Array(WINDOWS.length);
   let next = 0;
 
-  // each worker keeps one page for all its nights (a warm session, as the
-  // original 3-window scraper did); a fresh context per night came back empty
+  // each worker keeps one warm session for all its nights
   async function worker() {
-    let ctx = await browser.newContext({ viewport: { width: 1440, height: 2400 } });
-    let page = await ctx.newPage();
+    const s = await openSession(browser);
     try {
       while (next < WINDOWS.length) {
         const i = next++;
-        try {
-          windows[i] = await priceWindow(page, b, code, WINDOWS[i]);
-        } catch (e) {
-          // one retry on a fresh session
-          await ctx.close();
-          ctx = await browser.newContext({ viewport: { width: 1440, height: 2400 } });
-          page = await ctx.newPage();
-          try {
-            windows[i] = await priceWindow(page, b, code, WINDOWS[i]);
-          } catch (e2) {
-            const w = WINDOWS[i];
-            windows[i] = { checkin: ymd(addDays(w.in)), checkout: ymd(addDays(w.in + w.nights)), nights: w.nights,
-              status: 'error', error: String(e2).slice(0, 200), rooms: [] };
-          }
-        }
+        windows[i] = await priceWindow(browser, s, b, code, WINDOWS[i]);
       }
     } finally {
-      await ctx.close();
+      await s.ctx.close().catch(() => {});
     }
   }
   await Promise.all(Array.from({ length: WORKERS }, worker));
@@ -261,43 +290,32 @@ async function scrapeBranch(browser, code) {
   };
 }
 
-// second look at every night that came back empty or failed. A night that is
-// still empty keeps its first result; one that now has rooms replaces it
+// second look at every night the engine never answered. Nights it answered as
+// empty were already checked twice; one that now has an answer is replaced
 async function retryEmpty(browser, out) {
-  // one warm session for all nights; a fresh context per night came back empty
-  const open = async () => {
-    const ctx = await browser.newContext({ viewport: { width: 1440, height: 2400 } });
-    return { ctx, page: await ctx.newPage() };
-  };
   for (let pass = 1; pass <= RETRY_PASSES; pass++) {
     const todo = [];
     let total = 0;
     for (const code of Object.keys(out.branches)) {
       (out.branches[code].windows || []).forEach((w, i) => {
         total++;
-        if (w.status !== 'ok') todo.push([code, i]);
+        if (w.status === 'error') todo.push([code, i]);
       });
     }
     if (!todo.length || Date.now() > RETRY_DEADLINE) break;
-    if (todo.length > total / 2) await new Promise(r => setTimeout(r, RETRY_PAUSE));
+    if (todo.length > total / 2) await sleep(RETRY_PAUSE);
     // nearest nights first: they matter most if the time runs out
     todo.sort((a, b) => a[1] - b[1]);
     let fixed = 0, tried = 0;
-    let s = await open();
+    const s = await openSession(browser);
     for (const [code, i] of todo) {
       if (Date.now() > RETRY_DEADLINE) break;
       tried++;
-      try {
-        const w = await priceWindow(s.page, BRANCHES[code], code, WINDOWS[i], RETRY_WAIT);
-        if (w.status === 'ok') { out.branches[code].windows[i] = w; fixed++; }
-      } catch (e) {
-        console.log('retry failed ' + code + ' +' + WINDOWS[i].in + ': ' + String(e).slice(0, 120));
-        await s.ctx.close().catch(() => {});
-        s = await open();
-      }
+      const w = await priceWindow(browser, s, BRANCHES[code], code, WINDOWS[i]);
+      if (w.status !== 'error') { out.branches[code].windows[i] = w; fixed++; }
     }
     await s.ctx.close().catch(() => {});
-    console.log('retry pass ' + pass + ': ' + fixed + ' fixed of ' + tried + ' tried, ' + todo.length + ' empty');
+    console.log('retry pass ' + pass + ': ' + fixed + ' answered of ' + tried + ' tried, ' + todo.length + ' open');
   }
 }
 
