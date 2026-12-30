@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:46:24.412Z",
+  "generated_at": "2026-12-30T01:33:27.856Z",
   "source": "Hotelogix Web Booking Engine (booking.staygrid.com)",
   "branches": {
     "shafa": {
@@ -11,112 +11,28 @@
       "tax": "شامل الضريبة",
       "windows": [
         {
-          "checkin": "2026-12-30",
-          "checkout": "2026-12-31",
+          "checkin": "2026-12-31",
+          "checkout": "2027-01-01",
           "nights": 1,
           "status": "no_rooms",
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985735866b340e12d5f1f____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985944186b345f72664e2____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
-        },
-        {
-          "checkin": "2026-12-31",
-          "checkout": "2027-01-01",
-          "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "SUT",
-            "room": "جناح من غرفة نوم وصالة",
-            "name_page": "Suite",
-            "total": 359,
-            "per_night": 359,
-            "rooms_left": 1
-          },
-          "rooms": [
-            {
-              "code": "SUT",
-              "room": "جناح من غرفة نوم وصالة",
-              "name_page": "Suite",
-              "total": 359,
-              "per_night": 359,
-              "rooms_left": 1
-            },
-            {
-              "code": "JVILA",
-              "room": "فيلا دورين مع بلكونة وإطلالة",
-              "name_page": "Junior Villa with View and Balcony",
-              "total": 479,
-              "per_night": 479,
-              "rooms_left": null
-            },
-            {
-              "code": "TBS",
-              "room": "جناح من غرفتين نوم وصالة",
-              "name_page": "Two Bedrooms Suite",
-              "total": 509,
-              "per_night": 509,
-              "rooms_left": null
-            },
-            {
-              "code": "TBSVB",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Two Bedrooms Suite with View and Balcony",
-              "total": 599,
-              "per_night": 599,
-              "rooms_left": 1
-            }
-          ]
         },
         {
           "checkin": "2027-01-01",
           "checkout": "2027-01-02",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "SUT",
-            "room": "جناح من غرفة نوم وصالة",
-            "name_page": "Suite",
-            "total": 359,
-            "per_night": 359,
-            "rooms_left": 2
-          },
-          "rooms": [
-            {
-              "code": "SUT",
-              "room": "جناح من غرفة نوم وصالة",
-              "name_page": "Suite",
-              "total": 359,
-              "per_night": 359,
-              "rooms_left": 2
-            },
-            {
-              "code": "JVILA",
-              "room": "فيلا دورين مع بلكونة وإطلالة",
-              "name_page": "Junior Villa with View and Balcony",
-              "total": 479,
-              "per_night": 479,
-              "rooms_left": 3
-            },
-            {
-              "code": "TBS",
-              "room": "جناح من غرفتين نوم وصالة",
-              "name_page": "Two Bedrooms Suite",
-              "total": 509,
-              "per_night": 509,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSVB",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Two Bedrooms Suite with View and Balcony",
-              "total": 599,
-              "per_night": 599,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985944816b345fb17c314____WUFYN",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
+          }
         },
         {
           "checkin": "2027-01-02",
@@ -146,7 +62,7 @@
               "name_page": "Suite with View and Balcony",
               "total": 309,
               "per_night": 309,
-              "rooms_left": 3
+              "rooms_left": 2
             },
             {
               "code": "SUTWT",
@@ -211,14 +127,6 @@
               "total": 269,
               "per_night": 269,
               "rooms_left": null
-            },
-            {
-              "code": "SUTWVB",
-              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Suite with View and Balcony",
-              "total": 309,
-              "per_night": 309,
-              "rooms_left": 1
             },
             {
               "code": "SUTWT",
@@ -338,73 +246,13 @@
           "checkin": "2027-01-05",
           "checkout": "2027-01-06",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "SUT",
-            "room": "جناح من غرفة نوم وصالة",
-            "name_page": "Suite",
-            "total": 269,
-            "per_night": 269,
-            "rooms_left": null
-          },
-          "rooms": [
-            {
-              "code": "SUT",
-              "room": "جناح من غرفة نوم وصالة",
-              "name_page": "Suite",
-              "total": 269,
-              "per_night": 269,
-              "rooms_left": null
-            },
-            {
-              "code": "SUTWVB",
-              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Suite with View and Balcony",
-              "total": 309,
-              "per_night": 309,
-              "rooms_left": 2
-            },
-            {
-              "code": "SUTWT",
-              "room": "جناح من غرفة نوم وصالة مع تراس",
-              "name_page": "Suite with Terrace",
-              "total": 329,
-              "per_night": 329,
-              "rooms_left": 1
-            },
-            {
-              "code": "JVILA",
-              "room": "فيلا دورين مع بلكونة وإطلالة",
-              "name_page": "Junior Villa with View and Balcony",
-              "total": 379,
-              "per_night": 379,
-              "rooms_left": null
-            },
-            {
-              "code": "TBS",
-              "room": "جناح من غرفتين نوم وصالة",
-              "name_page": "Two Bedrooms Suite",
-              "total": 399,
-              "per_night": 399,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSVB",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Two Bedrooms Suite with View and Balcony",
-              "total": 489,
-              "per_night": 489,
-              "rooms_left": null
-            },
-            {
-              "code": "HANDI",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
-              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
-              "total": 489,
-              "per_night": 489,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985947686b3460d0a7434____WUFYN",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
+          }
         },
         {
           "checkin": "2027-01-06",
@@ -482,129 +330,25 @@
           "checkin": "2027-01-07",
           "checkout": "2027-01-08",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "SUT",
-            "room": "جناح من غرفة نوم وصالة",
-            "name_page": "Suite",
-            "total": 499,
-            "per_night": 499,
-            "rooms_left": null
-          },
-          "rooms": [
-            {
-              "code": "SUT",
-              "room": "جناح من غرفة نوم وصالة",
-              "name_page": "Suite",
-              "total": 499,
-              "per_night": 499,
-              "rooms_left": null
-            },
-            {
-              "code": "SUTWVB",
-              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Suite with View and Balcony",
-              "total": 599,
-              "per_night": 599,
-              "rooms_left": 3
-            },
-            {
-              "code": "JVILA",
-              "room": "فيلا دورين مع بلكونة وإطلالة",
-              "name_page": "Junior Villa with View and Balcony",
-              "total": 639,
-              "per_night": 639,
-              "rooms_left": null
-            },
-            {
-              "code": "SUTWT",
-              "room": "جناح من غرفة نوم وصالة مع تراس",
-              "name_page": "Suite with Terrace",
-              "total": 659,
-              "per_night": 659,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBS",
-              "room": "جناح من غرفتين نوم وصالة",
-              "name_page": "Two Bedrooms Suite",
-              "total": 759,
-              "per_night": 759,
-              "rooms_left": 3
-            },
-            {
-              "code": "TBSVB",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Two Bedrooms Suite with View and Balcony",
-              "total": 799,
-              "per_night": 799,
-              "rooms_left": null
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985948396b346117c37a1____WUFYN",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
+          }
         },
         {
           "checkin": "2027-01-08",
           "checkout": "2027-01-09",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "SUT",
-            "room": "جناح من غرفة نوم وصالة",
-            "name_page": "Suite",
-            "total": 499,
-            "per_night": 499,
-            "rooms_left": null
-          },
-          "rooms": [
-            {
-              "code": "SUT",
-              "room": "جناح من غرفة نوم وصالة",
-              "name_page": "Suite",
-              "total": 499,
-              "per_night": 499,
-              "rooms_left": null
-            },
-            {
-              "code": "SUTWVB",
-              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Suite with View and Balcony",
-              "total": 599,
-              "per_night": 599,
-              "rooms_left": 2
-            },
-            {
-              "code": "JVILA",
-              "room": "فيلا دورين مع بلكونة وإطلالة",
-              "name_page": "Junior Villa with View and Balcony",
-              "total": 639,
-              "per_night": 639,
-              "rooms_left": null
-            },
-            {
-              "code": "SUTWT",
-              "room": "جناح من غرفة نوم وصالة مع تراس",
-              "name_page": "Suite with Terrace",
-              "total": 659,
-              "per_night": 659,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBS",
-              "room": "جناح من غرفتين نوم وصالة",
-              "name_page": "Two Bedrooms Suite",
-              "total": 759,
-              "per_night": 759,
-              "rooms_left": 3
-            },
-            {
-              "code": "TBSVB",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Two Bedrooms Suite with View and Balcony",
-              "total": 799,
-              "per_night": 799,
-              "rooms_left": null
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985948986b346152ee184____WUFYN",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
+          }
         },
         {
           "checkin": "2027-01-09",
@@ -738,13 +482,65 @@
           "checkin": "2027-01-11",
           "checkout": "2027-01-12",
           "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985741186b34102665039____WUFYN",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
-          }
+          "status": "ok",
+          "cheapest": {
+            "code": "SUT",
+            "room": "جناح من غرفة نوم وصالة",
+            "name_page": "Suite",
+            "total": 499,
+            "per_night": 499,
+            "rooms_left": null
+          },
+          "rooms": [
+            {
+              "code": "SUT",
+              "room": "جناح من غرفة نوم وصالة",
+              "name_page": "Suite",
+              "total": 499,
+              "per_night": 499,
+              "rooms_left": null
+            },
+            {
+              "code": "SUTWVB",
+              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Suite with View and Balcony",
+              "total": 599,
+              "per_night": 599,
+              "rooms_left": 3
+            },
+            {
+              "code": "JVILA",
+              "room": "فيلا دورين مع بلكونة وإطلالة",
+              "name_page": "Junior Villa with View and Balcony",
+              "total": 639,
+              "per_night": 639,
+              "rooms_left": null
+            },
+            {
+              "code": "SUTWT",
+              "room": "جناح من غرفة نوم وصالة مع تراس",
+              "name_page": "Suite with Terrace",
+              "total": 659,
+              "per_night": 659,
+              "rooms_left": 1
+            },
+            {
+              "code": "TBS",
+              "room": "جناح من غرفتين نوم وصالة",
+              "name_page": "Two Bedrooms Suite",
+              "total": 759,
+              "per_night": 759,
+              "rooms_left": 3
+            },
+            {
+              "code": "TBSVB",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Two Bedrooms Suite with View and Balcony",
+              "total": 799,
+              "per_night": 799,
+              "rooms_left": null
+            }
+          ]
         },
         {
           "checkin": "2027-01-12",
@@ -818,7 +614,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985741896b34106d8ea71____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985950986b34621a5da17____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         },
@@ -853,14 +649,6 @@
               "rooms_left": 3
             },
             {
-              "code": "HANDI",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
-              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
-              "total": 599,
-              "per_night": 599,
-              "rooms_left": 1
-            },
-            {
               "code": "JVILA",
               "room": "فيلا دورين مع بلكونة وإطلالة",
               "name_page": "Junior Villa with View and Balcony",
@@ -891,6 +679,14 @@
               "total": 799,
               "per_night": 799,
               "rooms_left": null
+            },
+            {
+              "code": "HANDI",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
+              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
+              "total": 799,
+              "per_night": 799,
+              "rooms_left": 1
             }
           ]
         },
@@ -898,13 +694,73 @@
           "checkin": "2027-01-15",
           "checkout": "2027-01-16",
           "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985742606b3410b4b298a____WUFYN",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
-          }
+          "status": "ok",
+          "cheapest": {
+            "code": "SUT",
+            "room": "جناح من غرفة نوم وصالة",
+            "name_page": "Suite",
+            "total": 499,
+            "per_night": 499,
+            "rooms_left": null
+          },
+          "rooms": [
+            {
+              "code": "SUT",
+              "room": "جناح من غرفة نوم وصالة",
+              "name_page": "Suite",
+              "total": 499,
+              "per_night": 499,
+              "rooms_left": null
+            },
+            {
+              "code": "SUTWVB",
+              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Suite with View and Balcony",
+              "total": 599,
+              "per_night": 599,
+              "rooms_left": 3
+            },
+            {
+              "code": "JVILA",
+              "room": "فيلا دورين مع بلكونة وإطلالة",
+              "name_page": "Junior Villa with View and Balcony",
+              "total": 639,
+              "per_night": 639,
+              "rooms_left": null
+            },
+            {
+              "code": "SUTWT",
+              "room": "جناح من غرفة نوم وصالة مع تراس",
+              "name_page": "Suite with Terrace",
+              "total": 659,
+              "per_night": 659,
+              "rooms_left": 1
+            },
+            {
+              "code": "TBS",
+              "room": "جناح من غرفتين نوم وصالة",
+              "name_page": "Two Bedrooms Suite",
+              "total": 759,
+              "per_night": 759,
+              "rooms_left": null
+            },
+            {
+              "code": "TBSVB",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Two Bedrooms Suite with View and Balcony",
+              "total": 799,
+              "per_night": 799,
+              "rooms_left": null
+            },
+            {
+              "code": "HANDI",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
+              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
+              "total": 799,
+              "per_night": 799,
+              "rooms_left": 1
+            }
+          ]
         },
         {
           "checkin": "2027-01-16",
@@ -914,7 +770,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985743196b3410ef0942d____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985951816b34626d9d527____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         },
@@ -922,73 +778,13 @@
           "checkin": "2027-01-17",
           "checkout": "2027-01-18",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "SUT",
-            "room": "جناح من غرفة نوم وصالة",
-            "name_page": "Suite",
-            "total": 269,
-            "per_night": 269,
-            "rooms_left": null
-          },
-          "rooms": [
-            {
-              "code": "SUT",
-              "room": "جناح من غرفة نوم وصالة",
-              "name_page": "Suite",
-              "total": 269,
-              "per_night": 269,
-              "rooms_left": null
-            },
-            {
-              "code": "SUTWVB",
-              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Suite with View and Balcony",
-              "total": 309,
-              "per_night": 309,
-              "rooms_left": 3
-            },
-            {
-              "code": "SUTWT",
-              "room": "جناح من غرفة نوم وصالة مع تراس",
-              "name_page": "Suite with Terrace",
-              "total": 329,
-              "per_night": 329,
-              "rooms_left": 1
-            },
-            {
-              "code": "JVILA",
-              "room": "فيلا دورين مع بلكونة وإطلالة",
-              "name_page": "Junior Villa with View and Balcony",
-              "total": 379,
-              "per_night": 379,
-              "rooms_left": null
-            },
-            {
-              "code": "TBS",
-              "room": "جناح من غرفتين نوم وصالة",
-              "name_page": "Two Bedrooms Suite",
-              "total": 399,
-              "per_night": 399,
-              "rooms_left": null
-            },
-            {
-              "code": "TBSVB",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Two Bedrooms Suite with View and Balcony",
-              "total": 489,
-              "per_night": 489,
-              "rooms_left": null
-            },
-            {
-              "code": "HANDI",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
-              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
-              "total": 489,
-              "per_night": 489,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985952396b3462a756e05____WUFYN",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
+          }
         },
         {
           "checkin": "2027-01-18",
@@ -1042,7 +838,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -1114,7 +910,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": 4
+              "rooms_left": null
             },
             {
               "code": "TBSVB",
@@ -1210,73 +1006,13 @@
           "checkin": "2027-01-21",
           "checkout": "2027-01-22",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "SUT",
-            "room": "جناح من غرفة نوم وصالة",
-            "name_page": "Suite",
-            "total": 359,
-            "per_night": 359,
-            "rooms_left": null
-          },
-          "rooms": [
-            {
-              "code": "SUT",
-              "room": "جناح من غرفة نوم وصالة",
-              "name_page": "Suite",
-              "total": 359,
-              "per_night": 359,
-              "rooms_left": null
-            },
-            {
-              "code": "SUTWVB",
-              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Suite with View and Balcony",
-              "total": 399,
-              "per_night": 399,
-              "rooms_left": 3
-            },
-            {
-              "code": "SUTWT",
-              "room": "جناح من غرفة نوم وصالة مع تراس",
-              "name_page": "Suite with Terrace",
-              "total": 419,
-              "per_night": 419,
-              "rooms_left": 1
-            },
-            {
-              "code": "JVILA",
-              "room": "فيلا دورين مع بلكونة وإطلالة",
-              "name_page": "Junior Villa with View and Balcony",
-              "total": 479,
-              "per_night": 479,
-              "rooms_left": null
-            },
-            {
-              "code": "TBS",
-              "room": "جناح من غرفتين نوم وصالة",
-              "name_page": "Two Bedrooms Suite",
-              "total": 509,
-              "per_night": 509,
-              "rooms_left": 4
-            },
-            {
-              "code": "TBSVB",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Two Bedrooms Suite with View and Balcony",
-              "total": 599,
-              "per_night": 599,
-              "rooms_left": null
-            },
-            {
-              "code": "HANDI",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
-              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
-              "total": 599,
-              "per_night": 599,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985954256b346361aefa1____WUFYN",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
+          }
         },
         {
           "checkin": "2027-01-22",
@@ -1354,13 +1090,73 @@
           "checkin": "2027-01-23",
           "checkout": "2027-01-24",
           "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985745006b3411a43098c____WUFYN",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
-          }
+          "status": "ok",
+          "cheapest": {
+            "code": "SUT",
+            "room": "جناح من غرفة نوم وصالة",
+            "name_page": "Suite",
+            "total": 269,
+            "per_night": 269,
+            "rooms_left": null
+          },
+          "rooms": [
+            {
+              "code": "SUT",
+              "room": "جناح من غرفة نوم وصالة",
+              "name_page": "Suite",
+              "total": 269,
+              "per_night": 269,
+              "rooms_left": null
+            },
+            {
+              "code": "SUTWVB",
+              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Suite with View and Balcony",
+              "total": 309,
+              "per_night": 309,
+              "rooms_left": 3
+            },
+            {
+              "code": "SUTWT",
+              "room": "جناح من غرفة نوم وصالة مع تراس",
+              "name_page": "Suite with Terrace",
+              "total": 329,
+              "per_night": 329,
+              "rooms_left": 1
+            },
+            {
+              "code": "JVILA",
+              "room": "فيلا دورين مع بلكونة وإطلالة",
+              "name_page": "Junior Villa with View and Balcony",
+              "total": 379,
+              "per_night": 379,
+              "rooms_left": null
+            },
+            {
+              "code": "TBS",
+              "room": "جناح من غرفتين نوم وصالة",
+              "name_page": "Two Bedrooms Suite",
+              "total": 399,
+              "per_night": 399,
+              "rooms_left": null
+            },
+            {
+              "code": "TBSVB",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Two Bedrooms Suite with View and Balcony",
+              "total": 489,
+              "per_night": 489,
+              "rooms_left": null
+            },
+            {
+              "code": "HANDI",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
+              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
+              "total": 489,
+              "per_night": 489,
+              "rooms_left": 1
+            }
+          ]
         },
         {
           "checkin": "2027-01-24",
@@ -1370,7 +1166,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985745586b3411de85a09____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985955986b34640ed7cd2____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         },
@@ -1382,7 +1178,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985746166b341218f31e6____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985956566b3464487fac9____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         },
@@ -1394,7 +1190,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985746756b341253262cd____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985957146b34648238bf4____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         },
@@ -1474,18 +1270,6 @@
           "checkin": "2027-01-28",
           "checkout": "2027-01-29",
           "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985747466b34129a6d58c____WUFYN",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
-          }
-        },
-        {
-          "checkin": "2027-01-29",
-          "checkout": "2027-01-30",
-          "nights": 1,
           "status": "ok",
           "cheapest": {
             "code": "SUT",
@@ -1555,32 +1339,20 @@
           ]
         },
         {
+          "checkin": "2027-01-29",
+          "checkout": "2027-01-30",
+          "nights": 1,
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985957986b3464d615158____WUFYN",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
+          }
+        },
+        {
           "checkin": "2027-01-30",
           "checkout": "2027-01-31",
-          "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985748176b3412e176651____WUFYN",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
-          }
-        },
-        {
-          "checkin": "2027-01-31",
-          "checkout": "2027-02-01",
-          "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985748756b34131bd582e____WUFYN",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
-          }
-        },
-        {
-          "checkin": "2027-02-01",
-          "checkout": "2027-02-02",
           "nights": 1,
           "status": "ok",
           "cheapest": {
@@ -1649,6 +1421,90 @@
               "rooms_left": 1
             }
           ]
+        },
+        {
+          "checkin": "2027-01-31",
+          "checkout": "2027-02-01",
+          "nights": 1,
+          "status": "ok",
+          "cheapest": {
+            "code": "SUT",
+            "room": "جناح من غرفة نوم وصالة",
+            "name_page": "Suite",
+            "total": 269,
+            "per_night": 269,
+            "rooms_left": null
+          },
+          "rooms": [
+            {
+              "code": "SUT",
+              "room": "جناح من غرفة نوم وصالة",
+              "name_page": "Suite",
+              "total": 269,
+              "per_night": 269,
+              "rooms_left": null
+            },
+            {
+              "code": "SUTWVB",
+              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Suite with View and Balcony",
+              "total": 309,
+              "per_night": 309,
+              "rooms_left": 3
+            },
+            {
+              "code": "SUTWT",
+              "room": "جناح من غرفة نوم وصالة مع تراس",
+              "name_page": "Suite with Terrace",
+              "total": 329,
+              "per_night": 329,
+              "rooms_left": 1
+            },
+            {
+              "code": "JVILA",
+              "room": "فيلا دورين مع بلكونة وإطلالة",
+              "name_page": "Junior Villa with View and Balcony",
+              "total": 379,
+              "per_night": 379,
+              "rooms_left": null
+            },
+            {
+              "code": "TBS",
+              "room": "جناح من غرفتين نوم وصالة",
+              "name_page": "Two Bedrooms Suite",
+              "total": 399,
+              "per_night": 399,
+              "rooms_left": 4
+            },
+            {
+              "code": "TBSVB",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Two Bedrooms Suite with View and Balcony",
+              "total": 489,
+              "per_night": 489,
+              "rooms_left": null
+            },
+            {
+              "code": "HANDI",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
+              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
+              "total": 489,
+              "per_night": 489,
+              "rooms_left": 1
+            }
+          ]
+        },
+        {
+          "checkin": "2027-02-01",
+          "checkout": "2027-02-02",
+          "nights": 1,
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985958826b34652a235e2____WUFYN",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
+          }
         },
         {
           "checkin": "2027-02-02",
@@ -1702,7 +1558,7 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": null
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
@@ -1726,13 +1582,73 @@
           "checkin": "2027-02-03",
           "checkout": "2027-02-04",
           "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985749606b341370cbf64____WUFYN",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
-          }
+          "status": "ok",
+          "cheapest": {
+            "code": "SUT",
+            "room": "جناح من غرفة نوم وصالة",
+            "name_page": "Suite",
+            "total": 269,
+            "per_night": 269,
+            "rooms_left": null
+          },
+          "rooms": [
+            {
+              "code": "SUT",
+              "room": "جناح من غرفة نوم وصالة",
+              "name_page": "Suite",
+              "total": 269,
+              "per_night": 269,
+              "rooms_left": null
+            },
+            {
+              "code": "SUTWVB",
+              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Suite with View and Balcony",
+              "total": 309,
+              "per_night": 309,
+              "rooms_left": 3
+            },
+            {
+              "code": "SUTWT",
+              "room": "جناح من غرفة نوم وصالة مع تراس",
+              "name_page": "Suite with Terrace",
+              "total": 329,
+              "per_night": 329,
+              "rooms_left": 1
+            },
+            {
+              "code": "JVILA",
+              "room": "فيلا دورين مع بلكونة وإطلالة",
+              "name_page": "Junior Villa with View and Balcony",
+              "total": 379,
+              "per_night": 379,
+              "rooms_left": null
+            },
+            {
+              "code": "TBS",
+              "room": "جناح من غرفتين نوم وصالة",
+              "name_page": "Two Bedrooms Suite",
+              "total": 399,
+              "per_night": 399,
+              "rooms_left": 4
+            },
+            {
+              "code": "TBSVB",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Two Bedrooms Suite with View and Balcony",
+              "total": 489,
+              "per_night": 489,
+              "rooms_left": null
+            },
+            {
+              "code": "HANDI",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
+              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
+              "total": 489,
+              "per_night": 489,
+              "rooms_left": 1
+            }
+          ]
         },
         {
           "checkin": "2027-02-04",
@@ -1742,7 +1658,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985750186b3413aae80bb____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985959656b34657d619de____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         },
@@ -1750,73 +1666,13 @@
           "checkin": "2027-02-05",
           "checkout": "2027-02-06",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "SUT",
-            "room": "جناح من غرفة نوم وصالة",
-            "name_page": "Suite",
-            "total": 359,
-            "per_night": 359,
-            "rooms_left": null
-          },
-          "rooms": [
-            {
-              "code": "SUT",
-              "room": "جناح من غرفة نوم وصالة",
-              "name_page": "Suite",
-              "total": 359,
-              "per_night": 359,
-              "rooms_left": null
-            },
-            {
-              "code": "SUTWVB",
-              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Suite with View and Balcony",
-              "total": 399,
-              "per_night": 399,
-              "rooms_left": 3
-            },
-            {
-              "code": "SUTWT",
-              "room": "جناح من غرفة نوم وصالة مع تراس",
-              "name_page": "Suite with Terrace",
-              "total": 419,
-              "per_night": 419,
-              "rooms_left": 1
-            },
-            {
-              "code": "JVILA",
-              "room": "فيلا دورين مع بلكونة وإطلالة",
-              "name_page": "Junior Villa with View and Balcony",
-              "total": 479,
-              "per_night": 479,
-              "rooms_left": null
-            },
-            {
-              "code": "TBS",
-              "room": "جناح من غرفتين نوم وصالة",
-              "name_page": "Two Bedrooms Suite",
-              "total": 509,
-              "per_night": 509,
-              "rooms_left": 4
-            },
-            {
-              "code": "TBSVB",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Two Bedrooms Suite with View and Balcony",
-              "total": 599,
-              "per_night": 599,
-              "rooms_left": null
-            },
-            {
-              "code": "HANDI",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
-              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
-              "total": 599,
-              "per_night": 599,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985960236b3465b74ab0d____WUFYN",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
+          }
         },
         {
           "checkin": "2027-02-06",
@@ -1826,13 +1682,25 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985750906b3413f207698____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985960816b3465f129cb0____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         },
         {
           "checkin": "2027-02-07",
           "checkout": "2027-02-08",
+          "nights": 1,
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985961386b34662af3c84____WUFYN",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
+          }
+        },
+        {
+          "checkin": "2027-02-08",
+          "checkout": "2027-02-09",
           "nights": 1,
           "status": "ok",
           "cheapest": {
@@ -1882,145 +1750,37 @@
               "name_page": "Two Bedrooms Suite",
               "total": 399,
               "per_night": 399,
-              "rooms_left": null
-            },
-            {
-              "code": "TBSVB",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Two Bedrooms Suite with View and Balcony",
-              "total": 489,
-              "per_night": 489,
-              "rooms_left": null
-            },
-            {
-              "code": "HANDI",
-              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
-              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
-              "total": 489,
-              "per_night": 489,
-              "rooms_left": 1
-            }
-          ]
-        },
-        {
-          "checkin": "2027-02-08",
-          "checkout": "2027-02-09",
-          "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985751696b341441482a4____WUFYN",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
-          }
-        },
-        {
-          "checkin": "2027-02-09",
-          "checkout": "2027-02-10",
-          "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985752326b341480e6561____WUFYN",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
-          }
-        },
-        {
-          "checkin": "2027-02-10",
-          "checkout": "2027-02-11",
-          "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985752916b3414bb8afda____WUFYN",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
-          }
-        },
-        {
-          "checkin": "2027-02-11",
-          "checkout": "2027-02-12",
-          "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "SUT",
-            "room": "جناح من غرفة نوم وصالة",
-            "name_page": "Suite",
-            "total": 359,
-            "per_night": 359,
-            "rooms_left": null
-          },
-          "rooms": [
-            {
-              "code": "SUT",
-              "room": "جناح من غرفة نوم وصالة",
-              "name_page": "Suite",
-              "total": 359,
-              "per_night": 359,
-              "rooms_left": null
-            },
-            {
-              "code": "SUTWVB",
-              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
-              "name_page": "Suite with View and Balcony",
-              "total": 399,
-              "per_night": 399,
-              "rooms_left": 3
-            },
-            {
-              "code": "SUTWT",
-              "room": "جناح من غرفة نوم وصالة مع تراس",
-              "name_page": "Suite with Terrace",
-              "total": 419,
-              "per_night": 419,
-              "rooms_left": 1
-            },
-            {
-              "code": "JVILA",
-              "room": "فيلا دورين مع بلكونة وإطلالة",
-              "name_page": "Junior Villa with View and Balcony",
-              "total": 479,
-              "per_night": 479,
-              "rooms_left": null
-            },
-            {
-              "code": "TBS",
-              "room": "جناح من غرفتين نوم وصالة",
-              "name_page": "Two Bedrooms Suite",
-              "total": 509,
-              "per_night": 509,
               "rooms_left": 4
             },
             {
               "code": "TBSVB",
               "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
               "name_page": "Two Bedrooms Suite with View and Balcony",
-              "total": 599,
-              "per_night": 599,
+              "total": 489,
+              "per_night": 489,
               "rooms_left": null
             },
             {
               "code": "HANDI",
               "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
               "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
-              "total": 599,
-              "per_night": 599,
+              "total": 489,
+              "per_night": 489,
               "rooms_left": 1
             }
           ]
         },
         {
-          "checkin": "2027-02-12",
-          "checkout": "2027-02-13",
+          "checkin": "2027-02-09",
+          "checkout": "2027-02-10",
           "nights": 1,
           "status": "ok",
           "cheapest": {
             "code": "SUT",
             "room": "جناح من غرفة نوم وصالة",
             "name_page": "Suite",
-            "total": 359,
-            "per_night": 359,
+            "total": 269,
+            "per_night": 269,
             "rooms_left": null
           },
           "rooms": [
@@ -2028,59 +1788,155 @@
               "code": "SUT",
               "room": "جناح من غرفة نوم وصالة",
               "name_page": "Suite",
-              "total": 359,
-              "per_night": 359,
+              "total": 269,
+              "per_night": 269,
               "rooms_left": null
             },
             {
               "code": "SUTWVB",
               "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
               "name_page": "Suite with View and Balcony",
-              "total": 399,
-              "per_night": 399,
-              "rooms_left": 3
+              "total": 309,
+              "per_night": 309,
+              "rooms_left": 2
             },
             {
               "code": "SUTWT",
               "room": "جناح من غرفة نوم وصالة مع تراس",
               "name_page": "Suite with Terrace",
-              "total": 419,
-              "per_night": 419,
+              "total": 329,
+              "per_night": 329,
               "rooms_left": 1
             },
             {
               "code": "JVILA",
               "room": "فيلا دورين مع بلكونة وإطلالة",
               "name_page": "Junior Villa with View and Balcony",
-              "total": 479,
-              "per_night": 479,
+              "total": 379,
+              "per_night": 379,
               "rooms_left": null
             },
             {
               "code": "TBS",
               "room": "جناح من غرفتين نوم وصالة",
               "name_page": "Two Bedrooms Suite",
-              "total": 509,
-              "per_night": 509,
-              "rooms_left": null
+              "total": 399,
+              "per_night": 399,
+              "rooms_left": 4
             },
             {
               "code": "TBSVB",
               "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
               "name_page": "Two Bedrooms Suite with View and Balcony",
-              "total": 599,
-              "per_night": 599,
+              "total": 489,
+              "per_night": 489,
               "rooms_left": null
             },
             {
               "code": "HANDI",
               "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
               "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
-              "total": 599,
-              "per_night": 599,
+              "total": 489,
+              "per_night": 489,
               "rooms_left": 1
             }
           ]
+        },
+        {
+          "checkin": "2027-02-10",
+          "checkout": "2027-02-11",
+          "nights": 1,
+          "status": "ok",
+          "cheapest": {
+            "code": "SUT",
+            "room": "جناح من غرفة نوم وصالة",
+            "name_page": "Suite",
+            "total": 269,
+            "per_night": 269,
+            "rooms_left": null
+          },
+          "rooms": [
+            {
+              "code": "SUT",
+              "room": "جناح من غرفة نوم وصالة",
+              "name_page": "Suite",
+              "total": 269,
+              "per_night": 269,
+              "rooms_left": null
+            },
+            {
+              "code": "SUTWVB",
+              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Suite with View and Balcony",
+              "total": 309,
+              "per_night": 309,
+              "rooms_left": 2
+            },
+            {
+              "code": "SUTWT",
+              "room": "جناح من غرفة نوم وصالة مع تراس",
+              "name_page": "Suite with Terrace",
+              "total": 329,
+              "per_night": 329,
+              "rooms_left": 1
+            },
+            {
+              "code": "JVILA",
+              "room": "فيلا دورين مع بلكونة وإطلالة",
+              "name_page": "Junior Villa with View and Balcony",
+              "total": 379,
+              "per_night": 379,
+              "rooms_left": null
+            },
+            {
+              "code": "TBS",
+              "room": "جناح من غرفتين نوم وصالة",
+              "name_page": "Two Bedrooms Suite",
+              "total": 399,
+              "per_night": 399,
+              "rooms_left": 4
+            },
+            {
+              "code": "TBSVB",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Two Bedrooms Suite with View and Balcony",
+              "total": 489,
+              "per_night": 489,
+              "rooms_left": null
+            },
+            {
+              "code": "HANDI",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
+              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
+              "total": 489,
+              "per_night": 489,
+              "rooms_left": 1
+            }
+          ]
+        },
+        {
+          "checkin": "2027-02-11",
+          "checkout": "2027-02-12",
+          "nights": 1,
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985962336b346689e9e5d____WUFYN",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
+          }
+        },
+        {
+          "checkin": "2027-02-12",
+          "checkout": "2027-02-13",
+          "nights": 1,
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985962916b3466c3845d4____WUFYN",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
+          }
         },
         {
           "checkin": "2027-02-13",
@@ -2090,25 +1946,13 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/index/key/20bb125e9031d484017194e50625a57d17985754026b34152ad79b8____WUFYNWVaRG",
-            "page_text": "CORPORATE TRAVEL AGENT GUEST Powered by: Hotelogix"
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985963496b3466fd5e40d____WUFYN",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         },
         {
           "checkin": "2027-02-14",
           "checkout": "2027-02-15",
-          "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985755206b3415a0d9a74____WUFYN",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
-          }
-        },
-        {
-          "checkin": "2027-02-15",
-          "checkout": "2027-02-16",
           "nights": 1,
           "status": "ok",
           "cheapest": {
@@ -2179,6 +2023,18 @@
           ]
         },
         {
+          "checkin": "2027-02-15",
+          "checkout": "2027-02-16",
+          "nights": 1,
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/index/key/20bb125e9031d484017194e50625a57d17985964196b346743e44b5____WUFYNWVaRG",
+            "page_text": "CORPORATE TRAVEL AGENT GUEST Check-In - Check-Out 2 Adults 0 Children 1 Rooms SEARCH Powered by: Hotelogix"
+          }
+        },
+        {
           "checkin": "2027-02-16",
           "checkout": "2027-02-17",
           "nights": 1,
@@ -2186,7 +2042,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985756236b341607b0879____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985965296b3467b1b43d5____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         },
@@ -2266,21 +2122,145 @@
           "checkin": "2027-02-18",
           "checkout": "2027-02-19",
           "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985756946b34164e62ecf____WUFYN",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
-          }
+          "status": "ok",
+          "cheapest": {
+            "code": "SUT",
+            "room": "جناح من غرفة نوم وصالة",
+            "name_page": "Suite",
+            "total": 359,
+            "per_night": 359,
+            "rooms_left": null
+          },
+          "rooms": [
+            {
+              "code": "SUT",
+              "room": "جناح من غرفة نوم وصالة",
+              "name_page": "Suite",
+              "total": 359,
+              "per_night": 359,
+              "rooms_left": null
+            },
+            {
+              "code": "SUTWVB",
+              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Suite with View and Balcony",
+              "total": 399,
+              "per_night": 399,
+              "rooms_left": 3
+            },
+            {
+              "code": "SUTWT",
+              "room": "جناح من غرفة نوم وصالة مع تراس",
+              "name_page": "Suite with Terrace",
+              "total": 419,
+              "per_night": 419,
+              "rooms_left": 1
+            },
+            {
+              "code": "JVILA",
+              "room": "فيلا دورين مع بلكونة وإطلالة",
+              "name_page": "Junior Villa with View and Balcony",
+              "total": 479,
+              "per_night": 479,
+              "rooms_left": null
+            },
+            {
+              "code": "TBS",
+              "room": "جناح من غرفتين نوم وصالة",
+              "name_page": "Two Bedrooms Suite",
+              "total": 509,
+              "per_night": 509,
+              "rooms_left": null
+            },
+            {
+              "code": "TBSVB",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Two Bedrooms Suite with View and Balcony",
+              "total": 599,
+              "per_night": 599,
+              "rooms_left": null
+            },
+            {
+              "code": "HANDI",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
+              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
+              "total": 599,
+              "per_night": 599,
+              "rooms_left": 1
+            }
+          ]
         },
         {
           "checkin": "2027-02-19",
           "checkout": "2027-02-20",
           "nights": 1,
-          "status": "error",
-          "error": "Error: page.evaluate: Error: search_form_not_found\n    at eval (eval at evaluate (:234:30), <anonymous>:3:19)\n    at UtilityScript.evaluate (<anonymous>:236:17)\n    at UtilityScript.<anonymous> (<anon",
-          "rooms": []
+          "status": "ok",
+          "cheapest": {
+            "code": "SUT",
+            "room": "جناح من غرفة نوم وصالة",
+            "name_page": "Suite",
+            "total": 359,
+            "per_night": 359,
+            "rooms_left": null
+          },
+          "rooms": [
+            {
+              "code": "SUT",
+              "room": "جناح من غرفة نوم وصالة",
+              "name_page": "Suite",
+              "total": 359,
+              "per_night": 359,
+              "rooms_left": null
+            },
+            {
+              "code": "SUTWVB",
+              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Suite with View and Balcony",
+              "total": 399,
+              "per_night": 399,
+              "rooms_left": 3
+            },
+            {
+              "code": "SUTWT",
+              "room": "جناح من غرفة نوم وصالة مع تراس",
+              "name_page": "Suite with Terrace",
+              "total": 419,
+              "per_night": 419,
+              "rooms_left": 1
+            },
+            {
+              "code": "JVILA",
+              "room": "فيلا دورين مع بلكونة وإطلالة",
+              "name_page": "Junior Villa with View and Balcony",
+              "total": 479,
+              "per_night": 479,
+              "rooms_left": null
+            },
+            {
+              "code": "TBS",
+              "room": "جناح من غرفتين نوم وصالة",
+              "name_page": "Two Bedrooms Suite",
+              "total": 509,
+              "per_night": 509,
+              "rooms_left": null
+            },
+            {
+              "code": "TBSVB",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Two Bedrooms Suite with View and Balcony",
+              "total": 599,
+              "per_night": 599,
+              "rooms_left": null
+            },
+            {
+              "code": "HANDI",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة لذوي الاحتياجات الخاصة",
+              "name_page": "Handicap Two Bedrooms Suite with View and Balcony",
+              "total": 599,
+              "per_night": 599,
+              "rooms_left": 1
+            }
+          ]
         },
         {
           "checkin": "2027-02-20",
@@ -2290,7 +2270,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985757686b341698d46f4____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985966256b34681179170____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         },
@@ -2302,7 +2282,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985758326b3416d84edf6____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985966836b34684b28efe____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         },
@@ -2386,7 +2366,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985759276b341737e74ee____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985967546b3468920b1f5____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         },
@@ -2398,7 +2378,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985759866b341772738f5____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985968126b3468cc08cbf____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         },
@@ -2406,13 +2386,65 @@
           "checkin": "2027-02-25",
           "checkout": "2027-02-26",
           "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985760446b3417ac9834e____WUFYN",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
-          }
+          "status": "ok",
+          "cheapest": {
+            "code": "SUT",
+            "room": "جناح من غرفة نوم وصالة",
+            "name_page": "Suite",
+            "total": 359,
+            "per_night": 359,
+            "rooms_left": null
+          },
+          "rooms": [
+            {
+              "code": "SUT",
+              "room": "جناح من غرفة نوم وصالة",
+              "name_page": "Suite",
+              "total": 359,
+              "per_night": 359,
+              "rooms_left": null
+            },
+            {
+              "code": "SUTWVB",
+              "room": "جناح من غرفة نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Suite with View and Balcony",
+              "total": 399,
+              "per_night": 399,
+              "rooms_left": 3
+            },
+            {
+              "code": "SUTWT",
+              "room": "جناح من غرفة نوم وصالة مع تراس",
+              "name_page": "Suite with Terrace",
+              "total": 419,
+              "per_night": 419,
+              "rooms_left": 1
+            },
+            {
+              "code": "JVILA",
+              "room": "فيلا دورين مع بلكونة وإطلالة",
+              "name_page": "Junior Villa with View and Balcony",
+              "total": 479,
+              "per_night": 479,
+              "rooms_left": null
+            },
+            {
+              "code": "TBS",
+              "room": "جناح من غرفتين نوم وصالة",
+              "name_page": "Two Bedrooms Suite",
+              "total": 509,
+              "per_night": 509,
+              "rooms_left": 4
+            },
+            {
+              "code": "TBSVB",
+              "room": "جناح من غرفتين نوم وصالة مع بلكونة وإطلالة",
+              "name_page": "Two Bedrooms Suite with View and Balcony",
+              "total": 599,
+              "per_night": 599,
+              "rooms_left": null
+            }
+          ]
         },
         {
           "checkin": "2027-02-26",
@@ -2422,7 +2454,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985761036b3417e71040b____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985968826b346912d8040____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         },
@@ -2434,7 +2466,19 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985761616b34182198161____WUFYN",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985969406b34694c6ddda____WUFYN",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
+          }
+        },
+        {
+          "checkin": "2027-02-28",
+          "checkout": "2027-03-01",
+          "nights": 1,
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985969986b3469862354c____WUFYN",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA AL SHAFA BOOK NOW Previous Next Al Shfa242, Taif 26754, Taif, Makkah - 26754, Saudi Arabia 966127502322 http://Meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Cable Channels Cleanin"
           }
         }
@@ -2449,18 +2493,6 @@
       "tax": "شامل الضريبة",
       "windows": [
         {
-          "checkin": "2026-12-30",
-          "checkout": "2026-12-31",
-          "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985762196b34185bf13bd____VEwvO",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
-          }
-        },
-        {
           "checkin": "2026-12-31",
           "checkout": "2027-01-01",
           "nights": 1,
@@ -2468,8 +2500,8 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985763276b3418c72f923____VEwvO",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985971166b3469fc30a3c____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia Google Map No address found +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Co"
           }
         },
         {
@@ -2480,77 +2512,85 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/index/key/20bb125e9031d484017194e50625a57d17985763856b341901af58c____VEwvOVN1Lz",
-            "page_text": "CORPORATE TRAVEL AGENT GUEST × Only 5 request per second allowed. Check-In - Check-Out 2 Adults 0 Children 1 Rooms SEARCH About Us Merya Hotel Apartments - Tourism license number: 10008732 Powered by: Hotelogix"
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985972996b346ab339703____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
         {
           "checkin": "2027-01-02",
           "checkout": "2027-01-03",
           "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985764956b34196feeee9____VEwvO",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
-          }
-        },
-        {
-          "checkin": "2027-01-03",
-          "checkout": "2027-01-04",
-          "nights": 1,
           "status": "ok",
           "cheapest": {
-            "code": "OBA",
-            "room": "جناح",
-            "name_page": "Suite",
-            "total": 361.53,
-            "per_night": 361.53,
-            "rooms_left": null
+            "code": "STD",
+            "room": "ستوديو",
+            "name_page": "Studio",
+            "total": 272.51,
+            "per_night": 272.51,
+            "rooms_left": 1
           },
           "rooms": [
+            {
+              "code": "STD",
+              "room": "ستوديو",
+              "name_page": "Studio",
+              "total": 272.51,
+              "per_night": 272.51,
+              "rooms_left": 1
+            },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 361.53,
-              "per_night": 361.53,
+              "total": 330.5,
+              "per_night": 330.5,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 388.04,
-              "per_night": 388.04,
+              "total": 355.34,
+              "per_night": 355.34,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 591.35,
-              "per_night": 591.35,
-              "rooms_left": 1
+              "total": 545.86,
+              "per_night": 545.86,
+              "rooms_left": 2
             },
             {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 670.9,
-              "per_night": 670.9,
+              "code": "TBACV",
+              "room": "جناح غرفتين مع إطلالة على المدينة",
+              "name_page": "Two Bedrooms Suite with City View",
+              "total": 578.99,
+              "per_night": 578.99,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 715.1,
-              "per_night": 715.1,
+              "total": 661.82,
+              "per_night": 661.82,
               "rooms_left": 1
             }
           ]
+        },
+        {
+          "checkin": "2027-01-03",
+          "checkout": "2027-01-04",
+          "nights": 1,
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985974686b346b5cdbee8____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
         },
         {
           "checkin": "2027-01-04",
@@ -2560,7 +2600,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985766226b3419eea0c3f____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985975266b346b96dc13e____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -2572,7 +2612,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985766816b341a292ba24____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985975846b346bd09860b____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -2584,7 +2624,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985767396b341a63697e6____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985976426b346c0a3f801____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -2596,7 +2636,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985768036b341aa3901d1____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985976996b346c43dacb7____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -2604,73 +2644,13 @@
           "checkin": "2027-01-08",
           "checkout": "2027-01-09",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 380.02,
-            "per_night": 380.02,
-            "rooms_left": 3
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 380.02,
-              "per_night": 380.02,
-              "rooms_left": 3
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 471.41,
-              "per_night": 471.41,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 547.57,
-              "per_night": 547.57,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 783.65,
-              "per_night": 783.65,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 821.73,
-              "per_night": 821.73,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 875.04,
-              "per_night": 875.04,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 966.43,
-              "per_night": 966.43,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985977576b346c7db46d9____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
         },
         {
           "checkin": "2027-01-09",
@@ -2680,57 +2660,21 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985769786b341b5233355____VEwvO",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985978156b346cb781524____VEwvO",
+            "page_text": "CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next ••• Merya Hotel Apartments - Tourism license number: 10008732 Recommended For Adults, Children View All Rooms Available Suggested Price not found! undefined NaN, NaN - undefine"
           }
         },
         {
           "checkin": "2027-01-10",
           "checkout": "2027-01-11",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 409.53,
-            "per_night": 409.53,
-            "rooms_left": 1
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 409.53,
-              "per_night": 409.53,
-              "rooms_left": 1
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 508.02,
-              "per_night": 508.02,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 590.09,
-              "per_night": 590.09,
-              "rooms_left": null
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 885.55,
-              "per_night": 885.55,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985978736b346cf18b10d____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
         },
         {
           "checkin": "2027-01-11",
@@ -2740,7 +2684,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985770956b341bc788ef3____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985979316b346d2b9e66a____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -2748,13 +2692,9 @@
           "checkin": "2027-01-12",
           "checkout": "2027-01-13",
           "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985771626b341c0ab335e____VEwvO",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
-          }
+          "status": "error",
+          "error": "Error: page.evaluate: Error: search_form_not_found\n    at eval (eval at evaluate (:234:30), <anonymous>:3:19)\n    at UtilityScript.evaluate (<anonymous>:236:17)\n    at UtilityScript.<anonymous> (<anon",
+          "rooms": []
         },
         {
           "checkin": "2027-01-13",
@@ -2764,7 +2704,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985772706b341c76cc1f2____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985980046b346d749c79a____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -2776,7 +2716,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985773296b341cb114f65____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985981156b346de329080____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -2788,7 +2728,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985773876b341ceb5bca6____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985981736b346e1d3f61b____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -2800,7 +2740,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985774456b341d25df217____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985982306b346e56f3887____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -2812,7 +2752,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985775046b341d604cf60____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985982926b346e94cbce4____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -2820,65 +2760,13 @@
           "checkin": "2027-01-18",
           "checkout": "2027-01-19",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 258.17,
-            "per_night": 258.17,
-            "rooms_left": 3
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 258.17,
-              "per_night": 258.17,
-              "rooms_left": 3
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 311.48,
-              "per_night": 311.48,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 334.33,
-              "per_night": 334.33,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 509.49,
-              "per_night": 509.49,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 539.95,
-              "per_night": 539.95,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 616.11,
-              "per_night": 616.11,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985984076b346f0768952____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
         },
         {
           "checkin": "2027-01-19",
@@ -2888,7 +2776,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985776316b341ddf1ed77____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985984656b346f4148151____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -2900,7 +2788,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985776896b341e19ac5cd____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985985226b346f7ad21c8____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -2908,137 +2796,25 @@
           "checkin": "2027-01-21",
           "checkout": "2027-01-22",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 267.29,
-            "per_night": 267.29,
-            "rooms_left": 2
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 267.29,
-              "per_night": 267.29,
-              "rooms_left": 2
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 332.64,
-              "per_night": 332.64,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 352.24,
-              "per_night": 352.24,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 496.01,
-              "per_night": 496.01,
-              "rooms_left": 3
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 528.69,
-              "per_night": 528.69,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 554.83,
-              "per_night": 554.83,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 587.51,
-              "per_night": 587.51,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985985806b346fb48198e____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
         },
         {
           "checkin": "2027-01-22",
           "checkout": "2027-01-23",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 273.02,
-            "per_night": 273.02,
-            "rooms_left": 2
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 273.02,
-              "per_night": 273.02,
-              "rooms_left": 2
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 339.77,
-              "per_night": 339.77,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 359.8,
-              "per_night": 359.8,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 506.66,
-              "per_night": 506.66,
-              "rooms_left": 3
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 540.03,
-              "per_night": 540.03,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 600.11,
-              "per_night": 600.11,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985986386b346fee618f2____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
         },
         {
           "checkin": "2027-01-23",
@@ -3048,7 +2824,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985778796b341ed70926e____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985986966b3470282d438____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3060,7 +2836,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985779376b341f115a1aa____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985987546b34706227926____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3068,65 +2844,13 @@
           "checkin": "2027-01-25",
           "checkout": "2027-01-26",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 225.65,
-            "per_night": 225.65,
-            "rooms_left": 2
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 225.65,
-              "per_night": 225.65,
-              "rooms_left": 2
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 272.24,
-              "per_night": 272.24,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 292.21,
-              "per_night": 292.21,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 445.3,
-              "per_night": 445.3,
-              "rooms_left": 3
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 471.92,
-              "per_night": 471.92,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 538.49,
-              "per_night": 538.49,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985988126b34709c81f1a____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
         },
         {
           "checkin": "2027-01-26",
@@ -3136,7 +2860,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985780586b341f8a68ceb____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985988696b3470d5d72b8____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3148,7 +2872,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985781176b341fc56cbed____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985989276b34710f8ae14____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3160,7 +2884,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985781756b341fffed545____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985989856b3471494a297____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3172,7 +2896,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985782346b34203a87ae0____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985990436b34718339ed7____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3184,7 +2908,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985782936b3420751aca8____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985991086b3471c4a0876____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3196,7 +2920,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985783516b3420af9caad____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985992146b34722eeae53____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3204,9 +2928,13 @@
           "checkin": "2027-02-01",
           "checkout": "2027-02-02",
           "nights": 1,
-          "status": "error",
-          "error": "Error: page.evaluate: Error: search_form_not_found\n    at eval (eval at evaluate (:234:30), <anonymous>:3:19)\n    at UtilityScript.evaluate (<anonymous>:236:17)\n    at UtilityScript.<anonymous> (<anon",
-          "rooms": []
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985992726b347268d32f3____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
         },
         {
           "checkin": "2027-02-02",
@@ -3216,7 +2944,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985784316b3420ff21dd7____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985993306b3472a2842d1____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3228,7 +2956,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985785376b342169ab3ff____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985993886b3472dc5080a____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3236,73 +2964,13 @@
           "checkin": "2027-02-04",
           "checkout": "2027-02-05",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 262.32,
-            "per_night": 262.32,
-            "rooms_left": 3
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 262.32,
-              "per_night": 262.32,
-              "rooms_left": 3
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 326.46,
-              "per_night": 326.46,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 345.7,
-              "per_night": 345.7,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 486.8,
-              "per_night": 486.8,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 518.87,
-              "per_night": 518.87,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 544.53,
-              "per_night": 544.53,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 576.6,
-              "per_night": 576.6,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985994466b3473163ee00____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
         },
         {
           "checkin": "2027-02-05",
@@ -3384,7 +3052,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985787326b34222cc35cc____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985995816b34739da15ee____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3392,13 +3060,73 @@
           "checkin": "2027-02-07",
           "checkout": "2027-02-08",
           "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985787916b3422674345f____VEwvO",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
-          }
+          "status": "ok",
+          "cheapest": {
+            "code": "STD",
+            "room": "ستوديو",
+            "name_page": "Studio",
+            "total": 216.48,
+            "per_night": 216.48,
+            "rooms_left": 3
+          },
+          "rooms": [
+            {
+              "code": "STD",
+              "room": "ستوديو",
+              "name_page": "Studio",
+              "total": 216.48,
+              "per_night": 216.48,
+              "rooms_left": 3
+            },
+            {
+              "code": "OBA",
+              "room": "جناح",
+              "name_page": "Suite",
+              "total": 261.18,
+              "per_night": 261.18,
+              "rooms_left": null
+            },
+            {
+              "code": "OBACV",
+              "room": "جناح غرفة نوم مع إطلالة على المدينة",
+              "name_page": "One Bedroom Suite with City View",
+              "total": 280.33,
+              "per_night": 280.33,
+              "rooms_left": null
+            },
+            {
+              "code": "TBA",
+              "room": "جناح غرفتين",
+              "name_page": "Two Bedrooms Suite",
+              "total": 427.21,
+              "per_night": 427.21,
+              "rooms_left": 2
+            },
+            {
+              "code": "TBACV",
+              "room": "جناح غرفتين مع إطلالة على المدينة",
+              "name_page": "Two Bedrooms Suite with City View",
+              "total": 452.75,
+              "per_night": 452.75,
+              "rooms_left": 2
+            },
+            {
+              "code": "TBSS",
+              "room": "جناح غرفتين سوبيريور",
+              "name_page": "Two bedrooms superior suite",
+              "total": 484.68,
+              "per_night": 484.68,
+              "rooms_left": 1
+            },
+            {
+              "code": "TBSSC",
+              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
+              "name_page": "Two bedrooms superior suite With City View",
+              "total": 516.61,
+              "per_night": 516.61,
+              "rooms_left": 1
+            }
+          ]
         },
         {
           "checkin": "2027-02-08",
@@ -3408,7 +3136,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985788496b3422a1958e6____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985997076b34741b944d9____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3420,7 +3148,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985789086b3422dc09828____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985997656b34745557525____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3432,7 +3160,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985789666b34231624746____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985998226b34748edb52a____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3444,7 +3172,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985790246b342350b47fc____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985998806b3474c8722cf____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3456,7 +3184,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985790836b34238b50e02____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985999386b34750201c6c____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3468,7 +3196,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985791416b3423c54e485____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985999956b34753b87722____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3476,65 +3204,13 @@
           "checkin": "2027-02-14",
           "checkout": "2027-02-15",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "OBA",
-            "room": "جناح",
-            "name_page": "Suite",
-            "total": 282.2,
-            "per_night": 282.2,
-            "rooms_left": null
-          },
-          "rooms": [
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 282.2,
-              "per_night": 282.2,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 302.9,
-              "per_night": 302.9,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 461.59,
-              "per_night": 461.59,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 489.19,
-              "per_night": 489.19,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 523.68,
-              "per_night": 523.68,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 558.18,
-              "per_night": 558.18,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17986000536b347575482f2____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
         },
         {
           "checkin": "2027-02-15",
@@ -3544,7 +3220,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985792656b342441f1309____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17986001116b3475af0492e____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3556,7 +3232,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985793246b34247c40138____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17986001686b3475e8cec45____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3564,73 +3240,13 @@
           "checkin": "2027-02-17",
           "checkout": "2027-02-18",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 224.64,
-            "per_night": 224.64,
-            "rooms_left": 2
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 224.64,
-              "per_night": 224.64,
-              "rooms_left": 2
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 269.69,
-              "per_night": 269.69,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 289,
-              "per_night": 289,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 437.04,
-              "per_night": 437.04,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 462.79,
-              "per_night": 462.79,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 462.79,
-              "per_night": 462.79,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 527.15,
-              "per_night": 527.15,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17986002266b347622a8acf____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
         },
         {
           "checkin": "2027-02-18",
@@ -3640,7 +3256,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985794506b3424faef292____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17986002846b34765c3a375____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3652,7 +3268,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985795096b3425358ed51____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17986003416b347695f004a____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3660,25 +3276,13 @@
           "checkin": "2027-02-20",
           "checkout": "2027-02-21",
           "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985795686b3425705dec5____VEwvO",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
-          }
-        },
-        {
-          "checkin": "2027-02-21",
-          "checkout": "2027-02-22",
-          "nights": 1,
           "status": "ok",
           "cheapest": {
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 212.05,
-            "per_night": 212.05,
+            "total": 206.1,
+            "per_night": 206.1,
             "rooms_left": 3
           },
           "rooms": [
@@ -3686,59 +3290,71 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 212.05,
-              "per_night": 212.05,
+              "total": 206.1,
+              "per_night": 206.1,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 255.83,
-              "per_night": 255.83,
+              "total": 249.95,
+              "per_night": 249.95,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 274.6,
-              "per_night": 274.6,
+              "total": 268.74,
+              "per_night": 268.74,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 418.46,
-              "per_night": 418.46,
+              "total": 412.82,
+              "per_night": 412.82,
               "rooms_left": 2
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 443.48,
-              "per_night": 443.48,
+              "total": 437.88,
+              "per_night": 437.88,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 474.76,
-              "per_night": 474.76,
+              "total": 469.2,
+              "per_night": 469.2,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 506.03,
-              "per_night": 506.03,
+              "total": 500.52,
+              "per_night": 500.52,
               "rooms_left": 1
             }
           ]
+        },
+        {
+          "checkin": "2027-02-21",
+          "checkout": "2027-02-22",
+          "nights": 1,
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17986004686b3477141e9d8____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
         },
         {
           "checkin": "2027-02-22",
@@ -3748,7 +3364,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985796956b3425ef1a57e____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17986005256b34774de2325____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3760,7 +3376,7 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985797536b3426297278b____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17986005836b347787ce5a0____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         },
@@ -3768,97 +3384,25 @@
           "checkin": "2027-02-24",
           "checkout": "2027-02-25",
           "nights": 1,
-          "status": "ok",
-          "cheapest": {
-            "code": "STD",
-            "room": "ستوديو",
-            "name_page": "Studio",
-            "total": 222.3,
-            "per_night": 222.3,
-            "rooms_left": 2
-          },
-          "rooms": [
-            {
-              "code": "STD",
-              "room": "ستوديو",
-              "name_page": "Studio",
-              "total": 222.3,
-              "per_night": 222.3,
-              "rooms_left": 2
-            },
-            {
-              "code": "OBA",
-              "room": "جناح",
-              "name_page": "Suite",
-              "total": 266.89,
-              "per_night": 266.89,
-              "rooms_left": null
-            },
-            {
-              "code": "OBACV",
-              "room": "جناح غرفة نوم مع إطلالة على المدينة",
-              "name_page": "One Bedroom Suite with City View",
-              "total": 286,
-              "per_night": 286,
-              "rooms_left": null
-            },
-            {
-              "code": "TBA",
-              "room": "جناح غرفتين",
-              "name_page": "Two Bedrooms Suite",
-              "total": 432.5,
-              "per_night": 432.5,
-              "rooms_left": 3
-            },
-            {
-              "code": "TBACV",
-              "room": "جناح غرفتين مع إطلالة على المدينة",
-              "name_page": "Two Bedrooms Suite with City View",
-              "total": 457.98,
-              "per_night": 457.98,
-              "rooms_left": 2
-            },
-            {
-              "code": "TBSS",
-              "room": "جناح غرفتين سوبيريور",
-              "name_page": "Two bedrooms superior suite",
-              "total": 457.98,
-              "per_night": 457.98,
-              "rooms_left": 1
-            },
-            {
-              "code": "TBSSC",
-              "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
-              "name_page": "Two bedrooms superior suite With City View",
-              "total": 521.68,
-              "per_night": 521.68,
-              "rooms_left": 1
-            }
-          ]
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17986006486b3477c8e12f4____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
         },
         {
           "checkin": "2027-02-25",
           "checkout": "2027-02-26",
           "nights": 1,
-          "status": "no_rooms",
-          "cheapest": null,
-          "rooms": [],
-          "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985798796b3426a7a9cc2____VEwvO",
-            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
-          }
-        },
-        {
-          "checkin": "2027-02-26",
-          "checkout": "2027-02-27",
-          "nights": 1,
           "status": "ok",
           "cheapest": {
             "code": "STD",
             "room": "ستوديو",
             "name_page": "Studio",
-            "total": 253.92,
-            "per_night": 253.92,
+            "total": 254.3,
+            "per_night": 254.3,
             "rooms_left": 3
           },
           "rooms": [
@@ -3866,59 +3410,71 @@
               "code": "STD",
               "room": "ستوديو",
               "name_page": "Studio",
-              "total": 253.92,
-              "per_night": 253.92,
+              "total": 254.3,
+              "per_night": 254.3,
               "rooms_left": 3
             },
             {
               "code": "OBA",
               "room": "جناح",
               "name_page": "Suite",
-              "total": 316.01,
-              "per_night": 316.01,
+              "total": 316.48,
+              "per_night": 316.48,
               "rooms_left": null
             },
             {
               "code": "OBACV",
               "room": "جناح غرفة نوم مع إطلالة على المدينة",
               "name_page": "One Bedroom Suite with City View",
-              "total": 334.63,
-              "per_night": 334.63,
+              "total": 335.13,
+              "per_night": 335.13,
               "rooms_left": null
             },
             {
               "code": "TBA",
               "room": "جناح غرفتين",
               "name_page": "Two Bedrooms Suite",
-              "total": 471.21,
-              "per_night": 471.21,
+              "total": 471.92,
+              "per_night": 471.92,
               "rooms_left": 3
             },
             {
               "code": "TBACV",
               "room": "جناح غرفتين مع إطلالة على المدينة",
               "name_page": "Two Bedrooms Suite with City View",
-              "total": 502.26,
-              "per_night": 502.26,
+              "total": 503.01,
+              "per_night": 503.01,
               "rooms_left": 2
             },
             {
               "code": "TBSS",
               "room": "جناح غرفتين سوبيريور",
               "name_page": "Two bedrooms superior suite",
-              "total": 527.09,
-              "per_night": 527.09,
+              "total": 527.88,
+              "per_night": 527.88,
               "rooms_left": 1
             },
             {
               "code": "TBSSC",
               "room": "جناح غرفتين سوبيريور مع إطلالة على المدينة",
               "name_page": "Two bedrooms superior suite With City View",
-              "total": 558.13,
-              "per_night": 558.13,
+              "total": 558.97,
+              "per_night": 558.97,
               "rooms_left": 1
             }
           ]
+        },
+        {
+          "checkin": "2027-02-26",
+          "checkout": "2027-02-27",
+          "nights": 1,
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17986008276b34787b5a524____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
         },
         {
           "checkin": "2027-02-27",
@@ -3928,12 +3484,24 @@
           "cheapest": null,
           "rooms": [],
           "debug": {
-            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17985800066b3427263b769____VEwvO",
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17986008856b3478b53d3b9____VEwvO",
+            "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
+          }
+        },
+        {
+          "checkin": "2027-02-28",
+          "checkout": "2027-03-01",
+          "nights": 1,
+          "status": "no_rooms",
+          "cheapest": null,
+          "rooms": [],
+          "debug": {
+            "url": "https://booking.staygrid.com/webv2/index/selectroom/key/20bb125e9031d484017194e50625a57d17986009436b3478ef590ec____VEwvO",
             "page_text": "SAR CORPORATE TRAVEL AGENT GUEST MERYA HOTEL BOOK NOW Previous Next Al Zahra Distrect, Ahmed Al Attas St, Jeddah, Makkah - 123456, Saudi Arabia +966126394793 http://www.meryahotels.com 24 Hour Room Service Air Conditioning Air Purifiers Bat"
           }
         }
       ]
     }
   },
-  "summary": "shafa: 30/60 windows ok | zahra: 14/60 windows ok"
+  "summary": "shafa: 30/60 windows ok | zahra: 5/60 windows ok"
 }
